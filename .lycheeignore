@@ -1,0 +1,15 @@
+# Known false positives for the link checker.
+#
+# gitlab.gnome.org returns 406 to command-line checkers but the pages open
+# normally in a browser. See the note in docs/about.md.
+^https://gitlab\.gnome\.org/
+
+# Placeholder URLs used in the contributor guide and the entry template.
+^https://example\.com/
+^https://github\.com/owner/project$
+^https://github\.com/OWNER/REPO
+^https://github\.com/YOUR-USERNAME/
+
+# Local development URLs, if they are ever added to the docs.
+^http://localhost
+^http://127\.0\.0\.1
