@@ -1,0 +1,81 @@
+# RustAlternatives
+
+A curated catalog of Rust-powered alternatives to the software people use every day.
+
+This catalog is for anyone who wants to try something different from the big-name apps: a media player, a photo editor, a file manager, a chat app, or a small tool that makes the computer nicer to use. Every entry is a real, working project with a public repository, an open-source license, and a download page you can visit. "Alternative" here means you can use it for the same everyday job, not that it is a perfect copy.
+
+All 87 entries were checked in **December 2026**.
+
+## Why Rust
+
+- **Fast and responsive.** Rust programs are compiled to native code, so they can feel quick even on older computers.
+- **Memory safe by design.** The language prevents many common classes of bugs without needing a garbage collector.
+- **Small footprint.** Many of these apps use less memory and disk space than their mainstream counterparts.
+- **No forced telemetry.** Many projects here collect no usage data by default, and several can work entirely offline.
+
+Some apps use a Rust core together with a desktop framework such as Tauri, or an Electron shell around Rust networking code. The category notes say so when it matters for privacy or for how the app is built.
+
+## How to read this catalog
+
+**Platforms** shows the systems the project officially supports: Windows, macOS, Linux, Web, or Mobile.
+
+**Interface** is one of:
+
+- **GUI** — a normal window with buttons and menus.
+- **Terminal** — used by typing commands in a text window.
+- **Both** — the app offers a graphical window and a command-line mode.
+
+**Maturity** is a rough guide, not a promise:
+
+- **Experimental** — early software; expect rough edges and missing features.
+- **Beta** — usable day to day, but still changing and may break between versions.
+- **Stable** — released, widely used, and not carrying an alpha or beta warning.
+
+**Why choose it** lists the practical reason each project stands out, in the project's own verified terms. If a project has no clear differentiator, it gets no bullet.
+
+## Categories
+
+| Category | Entries |
+|---|---|
+| 🎬 [Streaming & multimedia](categories/streaming-multimedia.md) | 7 |
+| 🖼️ [Image editing & design](categories/image-editing-design.md) | 6 |
+| 🎞️ [Video & audio](categories/video-audio.md) | 6 |
+| 🌐 [Browsers & web](categories/browsers-web.md) | 8 |
+| 📝 [Productivity & office](categories/productivity-office.md) | 9 |
+| 💬 [Messaging & communication](categories/messaging-communication.md) | 4 |
+| 🎮 [Games & emulators](categories/games-emulators.md) | 8 |
+| 🔒 [Security & privacy](categories/security-privacy.md) | 5 |
+| 📁 [Files & storage](categories/files-storage.md) | 7 |
+| 🖥️ [Desktop & customization](categories/desktop-customization.md) | 8 |
+| 🧰 [Power users](categories/power-users.md) | 12 |
+| ✨ [Other](categories/other.md) | 7 |
+
+## Highlights
+
+- **[RustDesk](https://github.com/rustdesk/rustdesk)** — Remote desktop access you can host yourself, with no mandatory account. *(Security & privacy)*
+- **[Spacedrive](https://github.com/spacedriveapp/spacedrive)** — Brings local drives and cloud accounts into one file-manager window. *(Files & storage)*
+- **[Veloren](https://gitlab.com/veloren/veloren)** — A free, community-built voxel adventure with no purchases. *(Games & emulators)*
+- **[Halloy](https://github.com/squidowl/halloy)** — A fast, native IRC client for public chat communities. *(Messaging & communication)*
+- **[Rnote](https://github.com/flxzt/rnote)** — Handwriting, sketches, and PDF annotation with pressure-sensitive pen input. *(Productivity & office)*
+- **[Kooha](https://github.com/SeaDve/Kooha)** — Records your screen in a few clicks, without a studio setup. *(Video & audio)*
+- **[NewsFlash](https://gitlab.com/news-flash/news_flash_gtk)** — A native desktop reader that works with existing RSS accounts. *(Browsers & web)*
+- **[PaintFE](https://github.com/kylejckson/PaintFE)** — A portable paint and photo editor that runs without installation. *(Image editing & design)*
+
+## Inclusion criteria
+
+- The project is written mainly in Rust. Tauri, egui, Iced, Slint, and GTK-Rust apps count; a thin Rust helper inside a mostly web app does not.
+- The source code is public and carries a clear open-source license.
+- The project was active in the last 12 months, or is archived and explicitly stable or complete.
+- It is a real alternative to a program non-technical people know, not a library or developer framework.
+- Graphical apps are preferred. Terminal tools appear only in the Power users category.
+- Every fact comes from the project's repository, releases, or official site. Nothing is estimated or invented.
+
+## Contributing
+
+Corrections, new entries, and clearer descriptions are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request. Every proposal needs a public repository, a confirmed license, a working download link, and a quick check that the app still runs.
+
+## License
+
+This catalog is released under the MIT License. See [LICENSE](LICENSE) for the full text.
+
+Data checked: December 2026.
