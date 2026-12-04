@@ -72,17 +72,18 @@ You can also send a correction without touching any code: open an issue with the
 
 ## Highlights
 
+The ten most-starred projects in this catalog, checked in December 2026.
+
 - **[RustDesk](https://github.com/rustdesk/rustdesk)** — Remote desktop access you can host yourself, with no mandatory account. *(Security & privacy)*
-- **[Spacedrive](https://github.com/spacedriveapp/spacedrive)** — Brings local drives and cloud accounts into one file-manager window. *(Files & storage)*
-- **[Veloren](https://gitlab.com/veloren/veloren)** — A free, community-built voxel adventure with no purchases. *(Games & emulators)*
-- **[Halloy](https://github.com/squidowl/halloy)** — A fast, native IRC client for public chat communities. *(Messaging & communication)*
-- **[Rnote](https://github.com/flxzt/rnote)** — Handwriting, sketches, and PDF annotation with pressure-sensitive pen input. *(Notes & reading)*
-- **[Kooha](https://github.com/SeaDve/Kooha)** — Records your screen in a few clicks, without a studio setup. *(Video & audio)*
-- **[NewsFlash](https://gitlab.com/news-flash/news_flash_gtk)** — A native desktop reader that works with existing RSS accounts. *(Web tools)*
-- **[PaintFE](https://github.com/kylejckson/PaintFE)** — A portable paint and photo editor that runs without installation. *(Image editing & design)*
-- **[Alacritty](https://github.com/alacritty/alacritty)** — A fast GPU terminal with a small, reliable text configuration. *(Terminals & shells)*
-- **[Zed](https://github.com/zed-industries/zed)** — A collaborative code editor built for speed on every desktop. *(Code editors)*
-- **[RustScan](https://github.com/bee-san/RustScan)** — Finds open ports in seconds, then hands the scan to Nmap. *(Power users)*
+- **[Zed](https://github.com/zed-industries/zed)** — A fast collaborative code editor with AI assistance and multiplayer editing. *(Code editors)*
+- **[PhotoCraft](https://github.com/storytold/photocraft)** — A native photo editor with layers, masks and real Photoshop PSD files. *(Image editing & design)*
+- **[ripgrep](https://github.com/BurntSushi/ripgrep)** — Searches inside files and folders very fast while skipping ignored and binary files. *(Power users)*
+- **[Alacritty](https://github.com/alacritty/alacritty)** — A fast GPU-accelerated terminal with no tabs or splits, configured by a text file. *(Terminals & shells)*
+- **[bat](https://github.com/sharkdp/bat)** — Shows file contents with syntax highlighting, line numbers and Git change markers. *(Power users)*
+- **[Starship](https://github.com/starship/starship)** — A fast, customizable prompt that shows Git, language and runtime information in any shell. *(Terminals & shells)*
+- **[Helix](https://github.com/helix-editor/helix)** — A modal terminal editor with multiple selections and built-in language servers. *(Code editors)*
+- **[fd](https://github.com/sharkdp/fd)** — Finds files and folders by name using simple patterns and sensible defaults. *(Power users)*
+- **[Yazi](https://github.com/sxyazi/yazi)** — A fast terminal file manager with previews, tabs and asynchronous operations. *(Terminal files & backups)*
 
 ## Inclusion criteria
 
