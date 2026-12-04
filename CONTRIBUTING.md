@@ -10,7 +10,7 @@ A project can be listed when all of these are true:
 - It is a real alternative to a program that ordinary people know, such as a photo editor, file manager, media player, or chat app.
 - Its source repository is public and has a clear open-source license.
 - It has been active in the last 12 months, or it is archived and explicitly stable and complete.
-- It is not a library, framework, developer SDK, or command-line tool outside the Power users category.
+- It is not a library, framework, or developer SDK. Command-line tools belong in Terminals & shells, Terminal files & backups or Power users, and a terminal-interface editor may sit in Code editors.
 - It is not a fork presented as an original project, and it is not already listed under another name.
 
 ## Required data

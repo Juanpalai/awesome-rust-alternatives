@@ -1,6 +1,6 @@
-# 🌐 Browsers & web
+# 🌐 Web tools
 
-Browsers, feed readers, and download managers for daily web use.
+Feed readers, download managers, and browser-profile tools for daily web use.
 
 | Rust alternative | Replaces | What it does | Platforms | Interface | License | Last activity | Maturity | Download | Repo |
 |---|---|---|---|---|---|---|---|---|---|

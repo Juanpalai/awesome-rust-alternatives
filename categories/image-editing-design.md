@@ -11,6 +11,7 @@ Viewers, editors, and design tools for photos and graphics.
 | LightCraft | Adobe Lightroom | A non-destructive photo library and raw developer for culling, editing, keywording and exporting large photo collections. | Windows · macOS · Linux · Web | GUI | MIT OR Apache-2.0 | 2026-12 | Experimental | [Website](https://getartcraft.com/apps/lightcraft) | [GitHub](https://github.com/storytold/lightcraft) |
 | Loupe | Windows Photos / Eye of GNOME | A simple image viewer for looking at photos, with crop, rotate and flip tools built in. | Linux | GUI | GPL-3.0-or-later | 2026-12 | Stable | [Download](https://flathub.org/apps/org.gnome.Loupe) | [GitLab](https://gitlab.gnome.org/GNOME/loupe) |
 | Oculante | IrfanView / Windows Photo Viewer | A fast image viewer and light editor for opening, comparing and touching up pictures in many formats. | Windows · macOS · Linux | GUI | MIT | 2026-11 | Beta | [Download](https://github.com/woelper/oculante/releases) | [GitHub](https://github.com/woelper/oculante) |
+| OpenPencil | Figma / Pencil | An AI-assisted vector design tool for UI screens and illustrations, with Figma import and code export. | Windows · macOS · Linux · Web | GUI | MIT | 2026-11 | Beta | [Website](https://op.zseven.tech/) | [GitHub](https://github.com/ZSeven-W/openpencil) |
 | PaintFE | Paint.NET / Adobe Photoshop | A lightweight paint and photo editor with layers, brushes, filters and animation, shipped as a portable app. | Windows · macOS · Linux | GUI | MIT | 2026-12 | Stable | [Website](https://www.paintfe.com) | [GitHub](https://github.com/kylejckson/PaintFE) |
 | PhotoCraft | Adobe Photoshop | A native photo editor with layers, masks, adjustment layers, type, vectors and Photoshop PSD files, written entirely in Rust. | Windows · macOS · Linux · Web | GUI | MIT OR Apache-2.0 | 2026-12 | Experimental | [Website](https://getartcraft.com/apps/photocraft) | [GitHub](https://github.com/storytold/photocraft) |
 | VectorCraft | Adobe Illustrator | A vector illustration app for drawing logos, icons and artwork with paths, shapes, gradients and SVG files. | Windows · macOS · Linux · Web | GUI | MIT OR Apache-2.0 | 2026-12 | Experimental | [Website](https://getartcraft.com/apps/vectorcraft) | [GitHub](https://github.com/storytold/vectorcraft) |
@@ -24,6 +25,7 @@ Viewers, editors, and design tools for photos and graphics.
 - **LightCraft** — Non-destructive raw edits with a local photo library.
 - **Loupe** — Fast, GPU-accelerated and part of GNOME.
 - **Oculante** — Small, fast viewer with basic editing tools.
+- **OpenPencil** — Figma-style vector design with code export and a native binary.
 - **PaintFE** — Portable single executable with no install needed.
 - **PhotoCraft** — Real layered PSD files and familiar Photoshop-style tools.
 - **VectorCraft** — Native vector drawing that also runs in the browser.
@@ -33,6 +35,7 @@ Viewers, editors, and design tools for photos and graphics.
 - Graphite is a web app in alpha, with its Rust core compiled to WebAssembly.
 - Lap and Fotema keep photo libraries on your own computer; neither syncs to a cloud account.
 - PhotoCraft, LightCraft, VectorCraft and DesignCraft are ArtCraft alpha releases; DesignCraft is pre-alpha, so expect missing features and rough edges.
+- OpenPencil is a 0.8.x AI-first release; its Figma import runs through the CLI and file fidelity is not documented.
 
 Data checked: December 2026.
 
