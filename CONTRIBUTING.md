@@ -2,6 +2,45 @@
 
 Thank you for helping. This catalog only works if every entry is true, current, and easy for a non-technical person to understand. Small, careful contributions are more useful than large ones.
 
+## Welcome
+
+RustAlternatives is a list of everyday apps written mainly in Rust. It is read by people who want a photo editor, a file manager, a media player, or a chat app that is not the one they already know. Most readers never open the source code; they just want to know whether a program is real, maintained, and safe to try.
+
+That is why every contribution here is about accuracy and clear writing, not about code. A fixed download link or a corrected platform list is as valuable as a new entry.
+
+## Who can contribute
+
+Anyone can contribute. You do not need to know Rust, and you do not need to be a programmer.
+
+- If you use one of these apps, you can report a mistake or confirm that an entry is still correct.
+- If you know a project that deserves a place here, you can suggest it or add it yourself.
+- If you write clearly, you can improve a description that uses jargon.
+- If you are careful with details, you can verify a license, a release date, or a download page.
+- If you have never opened a pull request, the walkthrough below uses only the GitHub website for the simplest route.
+
+Maintainers review facts first and style second. Questions in an issue are welcome before any work begins.
+
+## Ways to help
+
+| How you can help | What it involves |
+|---|---|
+| Report a mistake | Open an issue with the page name, the entry, and what is wrong. A broken link, a wrong license, or an outdated platform is enough. |
+| Suggest a project | Open an issue with the project name, its repository, and the category you think fits. You do not have to write the entry. |
+| Submit an entry | Add one complete row, its `Why choose it` bullet, and any note, then open a pull request. |
+| Improve a description | Rewrite one sentence so a non-technical reader understands what the app does. Keep it under 25 words. |
+| Verify a stale entry | Recheck the release date, license, download link, and platforms, then report or fix what changed. |
+| Propose a category | Open an issue when a whole group of apps has no natural home. See [Propose a new category](#propose-a-new-category). |
+
+You can also review someone else's pull request, answer a question in an issue, or point out a category page that has grown hard to read.
+
+## Before you start
+
+- **Search first.** Look through the category pages and the README table. If the project is already listed, improve that row instead of adding a second one.
+- **One entry per pull request.** This keeps review simple and makes a mistake easy to revert. A separate pull request for a category proposal or a bulk correction is fine.
+- **You do not need permission to open an issue.** If you are unsure whether a project qualifies, ask there before doing the work.
+- **Check open pull requests.** Someone may already be adding the same app. A short comment is better than a duplicate.
+- **Keep the change focused.** Do not reformat unrelated rows, rename categories, or mix a new entry with a style cleanup.
+
 ## What qualifies
 
 A project can be listed when all of these are true:
@@ -10,8 +49,137 @@ A project can be listed when all of these are true:
 - It is a real alternative to a program that ordinary people know, such as a photo editor, file manager, media player, or chat app.
 - Its source repository is public and has a clear open-source license.
 - It has been active in the last 12 months, or it is archived and explicitly stable and complete.
-- It is not a library, framework, or developer SDK. Command-line tools belong in Terminals & shells, Terminal files & backups or Power users, and a terminal-interface editor may sit in Code editors.
+- It is not a library, framework, or developer SDK. Graphical apps are preferred. Command-line tools belong in Terminals & shells, Terminal files & backups or Power users, and a terminal-interface editor may sit in Code editors.
 - It is not a fork presented as an original project, and it is not already listed under another name.
+
+The December 2026 expansion prioritised projects with 2,000 or more GitHub stars. That was a criterion for this stage of the catalog, not a permanent rule. A smaller project can still qualify when it is a clear, useful alternative with a public repository and a confirmed license.
+
+## Choose the right category
+
+Each entry goes on the page that matches the app's main everyday job, not the technology it uses. If an app could fit two pages, choose the job a reader would search for first, and mention the other use in `notes`.
+
+| What the app does | Page | Example listed there |
+|---|---|---|
+| Runs commands in a terminal window, or replaces the shell, prompt, or multiplexer | [Terminals & shells](categories/terminals-shells.md) | Alacritty |
+| Edits source code with a graphical interface | [Code editors](categories/code-editors.md) | Zed |
+| Manages, transfers, backs up, or compresses files from the terminal | [Terminal files & backups](categories/terminal-files-backups.md) | Yazi |
+| Replaces a familiar command-line utility for text, data, Git, network, or keyboard work | [Power users](categories/power-users.md) | bat |
+| Manages files, disks, or backups in a graphical window | [Files & storage](categories/files-storage.md) | Spacedrive |
+| Plays local music or streams from a music service | [Music players](categories/music-players.md) | Psst |
+| Plays films and series, or runs a media centre or TV interface | [Video, TV & media centres](categories/video-tv.md) | Tsukimi |
+| Edits, records, converts, or processes video and audio | [Video & audio](categories/video-audio.md) | Kooha |
+| Edits photos, draws graphics, or designs layouts | [Image editing & design](categories/image-editing-design.md) | Graphite |
+| Writes documents, builds spreadsheets or slides, or works with PDFs | [Office & documents](categories/office-documents.md) | Ely Office |
+| Reads mail, manages a calendar, or transcribes meetings | [Mail & meetings](categories/mail-meetings.md) | Meetily |
+| Takes notes, draws, or reads ebooks | [Notes & reading](categories/notes-reading.md) | Rnote |
+| Reads feeds, downloads from the web, or manages browser profiles | [Web tools](categories/web-tools.md) | NewsFlash |
+| Chats, makes calls, or sends files to another person | [Messaging & communication](categories/messaging-communication.md) | Fractal |
+| Plays games, emulates old hardware, or manages a game library | [Games & emulators](categories/games-emulators.md) | Ruffle |
+| Stores passwords, protects privacy, or provides remote access | [Security & privacy](categories/security-privacy.md) | RustDesk |
+| Changes how the desktop looks or behaves: shells, window managers, bars, launchers, widgets | [Desktop & customization](categories/desktop-customization.md) | Niri |
+| Does one small everyday job: clipboard, snippets, colour picking, screenshots, small system helpers | [Everyday utilities](categories/everyday-utilities.md) | Espanso |
+
+The category pages are the source of truth for their own scope. Read the short introduction at the top of a page before choosing it.
+
+## Add a project step by step
+
+The example below adds one entry to [Terminal files & backups](categories/terminal-files-backups.md). The same steps work for any page.
+
+### Option A: edit on GitHub, without local Git
+
+This route needs only a browser and a GitHub account.
+
+1. Open the repository and press **Fork** to make your own copy.
+2. In your fork, open the category page, for example `categories/terminal-files-backups.md`.
+3. Press the pencil icon to edit the file.
+4. Add the row in alphabetical position, add the matching `Why choose it` bullet, and add a note only if there is a real caveat.
+5. Scroll down and write a short commit message, such as `Add Yazi to terminal files`.
+6. Choose **Create a new branch for this commit and start a pull request**, then press **Propose changes**.
+7. Give the pull request a clear title, fill in the checklist, and press **Create pull request**.
+
+If you cannot edit the file, you can still open an issue with the row text and a maintainer or another contributor can apply it.
+
+### Option B: work locally with Git
+
+Use this route if you already have Git installed and prefer an editor.
+
+1. Fork the repository on GitHub.
+2. Clone your fork and enter the folder:
+
+   ```bash
+   git clone https://github.com/YOUR-USERNAME/RustAlternatives.git
+   cd RustAlternatives
+   ```
+
+3. Create a branch with a short, descriptive name:
+
+   ```bash
+   git switch -c add-yazi
+   ```
+
+4. Edit the category page, then check the diff:
+
+   ```bash
+   git diff
+   ```
+
+5. Commit the change:
+
+   ```bash
+   git add categories/terminal-files-backups.md
+   git commit -m "Add Yazi to terminal files"
+   ```
+
+6. Push the branch to your fork:
+
+   ```bash
+   git push -u origin add-yazi
+   ```
+
+7. Open the repository page on GitHub and follow the **Compare & pull request** link. Describe the change, fill in the checklist, and submit.
+
+If the project adds a new page or changes a count, include the README edit in the same branch.
+
+### What to write in the row, the bullet, and the notes
+
+**The row.** Copy the shape from [templates/entry.md](templates/entry.md). It has exactly 10 cells, in this order: name, replaces, what it does, platforms, interface, license, last activity, maturity, download, repo. A real row looks like this:
+
+```markdown
+| Yazi | ranger / Midnight Commander | A fast terminal file manager with previews, tabs and asynchronous file operations. | Windows · macOS · Linux | Terminal | MIT | 2026-12 | Stable | [Download](https://github.com/sxyazi/yazi/releases) | [GitHub](https://github.com/sxyazi/yazi) |
+```
+
+- Put the row in alphabetical order by name, case-insensitive.
+- Join platforms with ` · ` and use only the names Windows, macOS, Linux, Web, and Mobile.
+- Use `GUI`, `Terminal`, or `Both` for the interface.
+- Write the license as a plain SPDX identifier, not a link.
+- Use `YYYY-MM` for the last activity date.
+- Link the download page with `[Download](url)` or `[Website](url)`, and the repository with `[GitHub](url)`, `[GitLab](url)`, `[Codeberg](url)`, or `[Repo](url)`.
+
+**The bullet.** Add one line under `### Why choose it`, in the same alphabetical position as the row:
+
+```markdown
+- **Yazi** — Fast previews and asynchronous file operations in the terminal.
+```
+
+The reason must be factual, 12 words or fewer, and already visible in the project's own documentation. If there is no clear differentiator, leave the bullet out; an empty reason is better than a slogan.
+
+**The notes.** Add a line under `### Notes` only when a reader needs it to avoid a surprise, for example a platform gap, a terminal dependency, or a pre-1.0 warning:
+
+```markdown
+- Yazi image previews depend on terminal support.
+```
+
+Do not repeat the description in the notes, and do not add general praise.
+
+### Update the README counts
+
+The README table lists every category with its number of entries. When you add a row, update that number in the same pull request. For example, if Terminal files & backups goes from 6 to 7 entries:
+
+```markdown
+| 🗂️ [Terminal files & backups](categories/terminal-files-backups.md) | 7 |
+```
+
+The catalog currently has 143 entries across 18 pages. The line `All 143 entries were checked in **December 2026**.` must match the real total, so change it to the new number in the same pull request. Never edit the count without adding the entry, and never add the entry without editing the count.
 
 ## Required data
 
@@ -32,6 +200,22 @@ Prepare one row with these fields:
 | `why` | A factual differentiator in 12 words or fewer, or an empty value. No marketing. |
 | `notes` | Framework or important caveats, or an empty value. |
 
+A complete real entry, as it appears on the Terminal files & backups page:
+
+```markdown
+| Yazi | ranger / Midnight Commander | A fast terminal file manager with previews, tabs and asynchronous file operations. | Windows · macOS · Linux | Terminal | MIT | 2026-12 | Stable | [Download](https://github.com/sxyazi/yazi/releases) | [GitHub](https://github.com/sxyazi/yazi) |
+```
+
+```markdown
+- **Yazi** — Fast previews and asynchronous file operations in the terminal.
+```
+
+```markdown
+- Yazi image previews depend on terminal support.
+```
+
+This example shows the three pieces together: the table row, the reason bullet, and the note. A project with no differentiator and no caveat needs only the row.
+
 ## How to verify
 
 Please check each point yourself instead of trusting a search result:
@@ -44,28 +228,83 @@ Please check each point yourself instead of trusting a search result:
 6. **Platforms** — list only systems the project officially supports. A build that compiles from source is not the same as an official download.
 7. **Description** — read it aloud. Would someone with no technical background understand it? If not, simplify it.
 
-## Pull request process
+Useful direct links, replacing `OWNER/REPO` with the project's repository path:
 
-1. Open one pull request per entry. This keeps review simple and makes mistakes easy to revert.
-2. Edit the category page that matches the app's main job.
-3. Keep the table sorted alphabetically by name, case-insensitive.
-4. Match the existing table row shape exactly, including all 10 columns.
-5. Add or update the `Why choose it` bullet only if the reason is factual and still true.
-6. If the count in the README changes, update the number for that category in the same pull request.
-7. Run the checklist below before submitting.
+- **Stars and general activity:** `https://github.com/OWNER/REPO` shows the star count, the latest commit date, and the license in the sidebar. Stars are context, not a requirement for most entries; the 2,000-star preference applied to the December 2026 expansion only.
+- **Commit history:** `https://github.com/OWNER/REPO/commits` shows the latest commit month.
+- **Releases:** `https://github.com/OWNER/REPO/releases` shows the latest release and its date.
+- **License file:** `https://github.com/OWNER/REPO/blob/HEAD/LICENSE` opens the license text directly. If that path does not exist, use the sidebar link or search the repository for `LICENSE`, `COPYING`, or `LICENSE.md`.
+- **GitLab projects:** use `https://gitlab.com/OWNER/REPO/-/commits` and `https://gitlab.com/OWNER/REPO/-/releases` in the same way.
 
-### Checklist
+Record the month you actually saw. Do not copy a date from a blog post or a search snippet, and do not round an old project forward to keep it in the catalog.
 
-- [ ] The repository is public and is the original project.
-- [ ] The license is confirmed and uses a valid SPDX identifier.
-- [ ] The last activity date is correct and no older than 12 months, unless the project is stable and complete.
-- [ ] The download link returns a working page.
-- [ ] The interface is confirmed as GUI, Terminal, or Both.
-- [ ] The supported platforms are confirmed from official sources.
-- [ ] The description is one plain sentence of 25 words or fewer.
-- [ ] The reason is 12 words or fewer and contains no marketing language.
-- [ ] The row has exactly 10 cells and is in the correct alphabetical position.
-- [ ] No other file or unrelated change is included.
+## Run the checks
+
+The repository includes a small checker that validates the shape and consistency of the whole catalog. It uses only the Python 3 standard library, so there is nothing to install.
+
+From the repository root, run:
+
+```bash
+python3 tools/check_catalog.py .
+```
+
+The checker reads every page in `categories/` and the README, then reports one line per page with its entry count, followed by `PASS` or `FAIL`.
+
+It checks that:
+
+- every table row has exactly 10 cells;
+- each row's platforms, interface, license, last activity, and maturity cells are not empty;
+- rows are in case-insensitive alphabetical order on each page;
+- each description is 25 words or fewer;
+- each `Why choose it` bullet is 12 words or fewer;
+- no project name appears twice across all pages;
+- every page has a `Data checked:` line and the `[Back to the catalog](../README.md)` link;
+- the README links every category page with the correct count;
+- the total in `All N entries` matches the sum of the pages.
+
+A passing run ends with:
+
+```text
+18 pages, 143 entries
+PASS
+```
+
+If it ends with `FAIL`, each problem is printed on its own line as `file:line: message`. Read the message, fix that exact spot, and run the command again. Common messages mean:
+
+- `9 cells` or `11 cells` — a pipe is missing or an extra pipe was added. Check the row against the template.
+- `order, 'X' after 'Y'` — move the row to its alphabetical position.
+- `description 27 words` — shorten the sentence.
+- `bullet 'X' 14 words` — shorten the reason.
+- `duplicate 'X'` — the project is already listed, possibly under another name.
+- `README: ... says 7, page has 6` — update the count in the README table.
+- `README: says 143 entries, catalog has 144` — update the total line.
+
+The checker does not confirm that a fact is true. It cannot tell whether a download page works, a license is correct, or a platform is supported; those still need the manual checks above.
+
+Before submitting, also compare your change with [templates/entry.md](templates/entry.md). The template contains the row shape, a filled-in example, the `Why choose it` bullet format, and a short verification checklist. Copy it rather than retyping the table structure.
+
+## Propose a new category
+
+The catalog has 18 category pages. A new one is justified when a group of qualifying apps has no natural home, not when a single app is hard to classify.
+
+Open an issue before creating a page, and include:
+
+- a short proposed name and a one-sentence scope;
+- at least three real projects that would go on the page, each with a repository link;
+- the closest existing page and why these apps do not fit it;
+- whether the new page would take entries from an existing page or add new ones.
+
+A maintainer will reply with a decision or a suggestion to widen an existing page. If the category is accepted, the pull request should add the page in `categories/`, add its row to the README table with the correct count, update the total, and make sure the new page follows the same structure as the others: title, short introduction, table, `Why choose it`, `Notes`, `Data checked: December 2026.`, and the back link.
+
+## Review process
+
+A maintainer will check the facts, the links, the license, and the writing. Reviews usually focus on accuracy first and style second.
+
+- **What is checked:** the repository is the original project, the license is correct, the activity date is current, the download link works, the platforms and interface are accurate, the row has 10 cells, and the text is plain English.
+- **A change request is normal.** It is part of the review, not a rejection. A maintainer may ask you to shorten a description, move a row, or verify one link again.
+- **No review time is promised.** This is a volunteer project, so please be patient and keep the discussion in the pull request.
+- **After the merge:** the entry becomes part of the catalog, and the README counts are updated with it. A later correction is still welcome; open a new issue or pull request with the evidence.
+- **Removal is possible.** If a project stops qualifying, for example because it is no longer maintained or its repository disappears, it may be removed even if it was listed before.
 
 ## Style rules
 
@@ -76,10 +315,6 @@ Please check each point yourself instead of trusting a search result:
 - Do not add badges, images, tracking links, or affiliate links.
 - Escape a pipe character as `\|` if it ever appears in text.
 - Do not use HTML in table cells.
-
-## Review
-
-A maintainer will check the facts, the links, the license, and the writing. Reviews usually focus on accuracy first and style second. Please be patient; a correction request is normal and not a rejection. If a project no longer meets the criteria, it may be removed even if it was listed before.
 
 ## Code of conduct
 

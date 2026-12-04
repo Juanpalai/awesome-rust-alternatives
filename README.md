@@ -58,6 +58,18 @@ A few source pages on gitlab.gnome.org return 406 to command-line checkers but o
 | 🖥️ [Desktop & customization](categories/desktop-customization.md) | 12 |
 | ✨ [Everyday utilities](categories/everyday-utilities.md) | 9 |
 
+## Contribute
+
+This catalog is built by people who use these apps, and you do not need to write Rust to help. Corrections, new entries, and clearer descriptions are welcome.
+
+1. **Pick a way to help.** Report a mistake, suggest a project, verify a stale entry, or write an entry yourself. See [Ways to help](CONTRIBUTING.md#ways-to-help).
+2. **Check what qualifies.** The project needs a public repository, a clear open-source license, real activity, and a plain everyday purpose. See [What qualifies](CONTRIBUTING.md#what-qualifies).
+3. **Find the right category.** Choose the page that matches the app's main job, not the technology behind it. See [Choose the right category](CONTRIBUTING.md#choose-the-right-category).
+4. **Add the entry.** Follow the row, bullet, and notes format, then update the category count and the total. See [Add a project step by step](CONTRIBUTING.md#add-a-project-step-by-step).
+5. **Run the checks and open a pull request.** One entry per pull request keeps review simple. See [Run the checks](CONTRIBUTING.md#run-the-checks).
+
+You can also send a correction without touching any code: open an issue with the page, the entry, and what is wrong. [CONTRIBUTING.md](CONTRIBUTING.md) explains the format, the checks, and the review process. Every proposal needs a public repository, a confirmed license, a working download link, and a quick check that the app still runs.
+
 ## Highlights
 
 - **[RustDesk](https://github.com/rustdesk/rustdesk)** — Remote desktop access you can host yourself, with no mandatory account. *(Security & privacy)*
@@ -81,10 +93,6 @@ A few source pages on gitlab.gnome.org return 406 to command-line checkers but o
 - Graphical apps are preferred. Terminal tools get their own sections (Terminals & shells, Terminal files & backups), CLI utilities live in Power users, and a terminal-interface (TUI) editor may sit in its subject section, such as Code editors.
 - The December 2026 expansion prioritised projects with 2,000 or more GitHub stars.
 - Every fact comes from the project's repository, releases, or official site. Nothing is estimated or invented.
-
-## Contributing
-
-Corrections, new entries, and clearer descriptions are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request. Every proposal needs a public repository, a confirmed license, a working download link, and a quick check that the app still runs.
 
 ## License
 
