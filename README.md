@@ -10,7 +10,7 @@ A curated list of open-source alternatives to everyday software, written in Rust
 - [Power Users](#power-users)
 - [Files and Storage](#files-and-storage)
 - [Music Players](#music-players)
-- [Video, TV and Media Centres](#video-tv-and-media-centres)
+- [Video, TV and Media Centers](#video-tv-and-media-centers)
 - [Video and Audio](#video-and-audio)
 - [Image Editing and Design](#image-editing-and-design)
 - [Office and Documents](#office-and-documents)
@@ -86,12 +86,12 @@ A curated list of open-source alternatives to everyday software, written in Rust
 - [Psst](https://github.com/jpochyla/psst) - A fast native Spotify player with playlists, search and playback through librespot, without Electron or a web view. Alternative to Spotify.
 - [Rune](https://github.com/Losses/rune) - A music player for your own collection with automatic recommendations, smart playlists and a classic media-player look. Alternative to iTunes and Windows Media Player.
 - [Sonora](https://github.com/sonorahq/sonora) - Plays music from Spotify, Apple Music, Tidal, Deezer and YouTube plus local files and home servers in one native window. Alternative to Spotify, Apple Music and Deezer.
-- [Spotifast](https://github.com/crmne/spotifast) - A lightweight native Spotify client with library, search, queue, visualisers and Spotify Connect playback, without an embedded browser. Alternative to Spotify.
+- [Spotifast](https://github.com/crmne/spotifast) - A lightweight native Spotify client with library, search, queue, visualizers and Spotify Connect playback, without an embedded browser. Alternative to Spotify.
 - [ytm-rs](https://github.com/grapedjuice/ytm-rs) - A native YouTube Music desktop player with synced karaoke lyrics, downloads, an equalizer and themes, without a browser engine. Alternative to YouTube Music and Pear Desktop.
 
-## Video, TV and Media Centres
+## Video, TV and Media Centers
 
-- [Fred TV](https://github.com/Fredolx/open-tv) - Plays live TV from IPTV playlists with recording, favourites and remote-control navigation on TV and desktop. Alternative to IPTV Smarters and Smart TV apps.
+- [Fred TV](https://github.com/Fredolx/open-tv) - Plays live TV from IPTV playlists with recording, favorites and remote-control navigation on TV and desktop. Alternative to IPTV Smarters and Smart TV apps.
 - [Glide](https://github.com/philn/glide) - A simple video and audio player for local and network files, with a clean, lightweight window. Alternative to VLC and QuickTime Player.
 - [OpenNOW](https://github.com/OpenCloudGaming/OpenNOW) - A community desktop client for GeForce NOW cloud gaming with a controller-friendly console layout and a native Rust streaming engine. Alternative to NVIDIA GeForce NOW.
 - [Soia](https://github.com/FengZeng/soia) - Plays local and network videos with HDR, Dolby Vision on Windows and macOS, plus casting and a phone remote. Alternative to VLC and PotPlayer.
@@ -104,9 +104,9 @@ A curated list of open-source alternatives to everyday software, written in Rust
 - [Cap](https://github.com/CapSoftware/Cap) - Records your screen, camera and microphone, then turns the result into a share link or a locally edited video. Alternative to Loom.
 - [Concat](https://github.com/jub0t/Concat) - Edits video with multi-track cutting, auto-captions, effects, keyframes and 4K export, without watermarks or an account. Alternative to CapCut.
 - [EffectCraft](https://github.com/storytold/effectcraft) - A motion graphics and compositing studio with compositions, keyframes, effects, 3D cameras and a render queue. Alternative to Adobe After Effects.
-- [FilmCraft](https://github.com/storytold/filmcraft) - A professional video editor for cutting, colour and sound, available on desktop and in the browser. Alternative to Adobe Premiere Pro and DaVinci Resolve.
+- [FilmCraft](https://github.com/storytold/filmcraft) - A professional video editor for cutting, color and sound, available on desktop and in the browser. Alternative to Adobe Premiere Pro and DaVinci Resolve.
 - [fmx](https://github.com/sudo-py-dev/fmx) - Converts video, audio, images and PDF files between formats with a simple desktop window. Alternative to HandBrake and Format Factory.
-- [Gyroflow](https://github.com/gyroflow/gyroflow) - Stabilises shaky action-camera footage using gyroscope data, with lens correction and rolling-shutter removal. Alternative to Adobe Premiere Pro Warp Stabilizer and Mercalli.
+- [Gyroflow](https://github.com/gyroflow/gyroflow) - Stabilizes shaky action-camera footage using gyroscope data, with lens correction and rolling-shutter removal. Alternative to Adobe Premiere Pro Warp Stabilizer and Mercalli.
 - [Kooha](https://github.com/SeaDve/Kooha) - Records your screen, a window or a region to a video file with a few clicks. Alternative to OBS Studio and QuickTime screen recording.
 - [ProWave](https://github.com/fabox-os/Pro-Wave) - A music-making studio with tracks, MIDI, a piano roll, mixer and built-in synth for recording songs. Alternative to FL Studio and Logic Pro.
 - [Venturi](https://github.com/VenturiVideo/Venturi) - A minimal video editor for cutting and arranging picture and sound on a timeline, built for speed. Alternative to Adobe Premiere Pro and iMovie.
@@ -210,7 +210,7 @@ A curated list of open-source alternatives to everyday software, written in Rust
 
 ## Everyday Utilities
 
-- [EcoPaste](https://github.com/EcoPasteHub/EcoPaste) - A clipboard manager that keeps a searchable history of copied text, images and files, with favourites and quick paste. Alternative to Windows Clipboard History and Maccy.
+- [EcoPaste](https://github.com/EcoPasteHub/EcoPaste) - A clipboard manager that keeps a searchable history of copied text, images and files, with favorites and quick paste. Alternative to Windows Clipboard History and Maccy.
 - [Espanso](https://github.com/espanso/espanso) - Types saved snippets, dates or replies for you when you type a short trigger word. Alternative to TextExpander and AutoHotkey text shortcuts.
 - [Eyedropper](https://github.com/FineFindus/eyedropper) - Picks any color on screen and shows its code in several formats for copying. Alternative to Color Picker and Digital Color Meter.
 - [Obfuscate](https://gitlab.gnome.org/World/obfuscate) - Hides private details in images by blurring or covering parts before sharing. Alternative to Photoshop blur and marker redaction.
@@ -234,6 +234,6 @@ Detailed entries by area:
 
 Core tools: [Terminals and Shells](categories/terminals-shells.md) (8), [Code Editors](categories/code-editors.md) (3), [Terminal Files and Backups](categories/terminal-files-backups.md) (6), [Power Users](categories/power-users.md) (17), [Files and Storage](categories/files-storage.md) (7), [Music Players](categories/music-players.md) (7).
 
-Media and documents: [Video, TV and Media Centres](categories/video-tv.md) (6), [Video and Audio](categories/video-audio.md) (10), [Image Editing and Design](categories/image-editing-design.md) (11), [Office and Documents](categories/office-documents.md) (8), [Mail and Meetings](categories/mail-meetings.md) (5), [Notes and Reading](categories/notes-reading.md) (4).
+Media and documents: [Video, TV and Media Centers](categories/video-tv.md) (6), [Video and Audio](categories/video-audio.md) (10), [Image Editing and Design](categories/image-editing-design.md) (11), [Office and Documents](categories/office-documents.md) (8), [Mail and Meetings](categories/mail-meetings.md) (5), [Notes and Reading](categories/notes-reading.md) (4).
 
 Web, games and system: [Web Tools](categories/web-tools.md) (8), [Messaging and Communication](categories/messaging-communication.md) (6), [Games and Emulators](categories/games-emulators.md) (9), [Security and Privacy](categories/security-privacy.md) (7), [Desktop and Customization](categories/desktop-customization.md) (12), [Everyday Utilities](categories/everyday-utilities.md) (9).

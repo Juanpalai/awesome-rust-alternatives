@@ -28,7 +28,7 @@ Terminal emulators, shells, prompts and multiplexers for a faster command line.
 
 - WezTerm has no tagged release since 2024-02; nightly builds are current, and its Cargo manifests omit an SPDX field while `LICENSE.md` is plainly MIT.
 - Alacritty has no tabs or splits; pair it with a multiplexer for panes.
-- fish has no native Windows build; Windows users run it under WSL. Its bundled components carry other licences (LGPL-2.0-or-later, MIT and PSF-2.0) in addition to GPL-2.0-only.
+- fish has no native Windows build; Windows users run it under WSL. Its bundled components carry other licenses (LGPL-2.0-or-later, MIT and PSF-2.0) in addition to GPL-2.0-only.
 - Nushell is pre-1.0 and occasionally changes command syntax.
 - Atuin sync needs an Atuin account or a self-hosted server.
 - Zellij is pre-1.0, and its configuration can change between releases.

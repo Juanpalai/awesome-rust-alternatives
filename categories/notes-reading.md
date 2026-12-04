@@ -19,7 +19,7 @@ Note-taking apps and ebook readers for writing, sketching and reading.
 ### Notes
 
 - NoteCraft stores notebooks as ordinary folders rather than in a cloud notebook.
-- Quiet is beta software changing quickly, and its Linux build is labelled experimental.
+- Quiet is beta software changing quickly, and its Linux build is labeled experimental.
 - Readest is a Tauri v2 shell with a TypeScript/Next.js interface; Rust handles native integration. Windows builds need the Edge WebView2 runtime. Its `Cargo.toml` uses the non-SPDX identifier `AGPL-3.0`, and the LICENSE text has no "or later" clause, so it is catalogued as AGPL-3.0-only.
 
 Data checked: December 2026.

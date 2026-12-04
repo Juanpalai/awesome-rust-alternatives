@@ -52,7 +52,7 @@ A project can be listed when all of these are true:
 - It is not a library, framework, or developer SDK. Graphical apps are preferred. Command-line tools belong in Terminals & shells, Terminal files & backups or Power users, and a terminal-interface editor may sit in Code editors.
 - It is not a fork presented as an original project, and it is not already listed under another name.
 
-The December 2026 expansion prioritised projects with 2,000 or more GitHub stars. That was a criterion for this stage of the catalog, not a permanent rule. A smaller project can still qualify when it is a clear, useful alternative with a public repository and a confirmed license.
+The December 2026 expansion prioritized projects with 2,000 or more GitHub stars. That was a criterion for this stage of the catalog, not a permanent rule. A smaller project can still qualify when it is a clear, useful alternative with a public repository and a confirmed license.
 
 ## Choose the right category
 
@@ -66,7 +66,7 @@ Each entry goes on the page that matches the app's main everyday job, not the te
 | Replaces a familiar command-line utility for text, data, Git, network, or keyboard work | [Power users](categories/power-users.md) | bat |
 | Manages files, disks, or backups in a graphical window | [Files & storage](categories/files-storage.md) | Spacedrive |
 | Plays local music or streams from a music service | [Music players](categories/music-players.md) | Psst |
-| Plays films and series, or runs a media centre or TV interface | [Video, TV & media centres](categories/video-tv.md) | Tsukimi |
+| Plays films and series, or runs a media center or TV interface | [Video, TV & media centers](categories/video-tv.md) | Tsukimi |
 | Edits, records, converts, or processes video and audio | [Video & audio](categories/video-audio.md) | Kooha |
 | Edits photos, draws graphics, or designs layouts | [Image editing & design](categories/image-editing-design.md) | Graphite |
 | Writes documents, builds spreadsheets or slides, or works with PDFs | [Office & documents](categories/office-documents.md) | Ely Office |
@@ -77,7 +77,7 @@ Each entry goes on the page that matches the app's main everyday job, not the te
 | Plays games, emulates old hardware, or manages a game library | [Games & emulators](categories/games-emulators.md) | Ruffle |
 | Stores passwords, protects privacy, or provides remote access | [Security & privacy](categories/security-privacy.md) | RustDesk |
 | Changes how the desktop looks or behaves: shells, window managers, bars, launchers, widgets | [Desktop & customization](categories/desktop-customization.md) | Niri |
-| Does one small everyday job: clipboard, snippets, colour picking, screenshots, small system helpers | [Everyday utilities](categories/everyday-utilities.md) | Espanso |
+| Does one small everyday job: clipboard, snippets, color picking, screenshots, small system helpers | [Everyday utilities](categories/everyday-utilities.md) | Espanso |
 
 The README is the main list. The category pages are the detailed reference for their own scope, and the two must stay in sync. Read the short introduction at the top of a page before choosing it.
 

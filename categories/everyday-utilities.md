@@ -4,7 +4,7 @@ Small utilities that make everyday tasks easier.
 
 | Rust alternative | Replaces | What it does | Platforms | Interface | License | Last activity | Maturity | Download | Repo |
 |---|---|---|---|---|---|---|---|---|---|
-| EcoPaste | Windows Clipboard History / Maccy | A clipboard manager that keeps a searchable history of copied text, images and files, with favourites and quick paste. | Windows · macOS | GUI | Apache-2.0 | 2026-08 | Stable | [Download](https://github.com/EcoPasteHub/EcoPaste/releases/latest) | [GitHub](https://github.com/EcoPasteHub/EcoPaste) |
+| EcoPaste | Windows Clipboard History / Maccy | A clipboard manager that keeps a searchable history of copied text, images and files, with favorites and quick paste. | Windows · macOS | GUI | Apache-2.0 | 2026-08 | Stable | [Download](https://github.com/EcoPasteHub/EcoPaste/releases/latest) | [GitHub](https://github.com/EcoPasteHub/EcoPaste) |
 | Espanso | TextExpander / AutoHotkey text shortcuts | Types saved snippets, dates or replies for you when you type a short trigger word. | Windows · macOS · Linux | Both | GPL-3.0-only | 2026-11 | Stable | [Download](https://espanso.org/install/) | [GitHub](https://github.com/espanso/espanso) |
 | Eyedropper | Color Picker / Digital Color Meter | Picks any color on screen and shows its code in several formats for copying. | Linux | GUI | GPL-3.0-only | 2026-11 | Stable | [Download](https://apps.gnome.org/Eyedropper/) | [GitHub](https://github.com/FineFindus/eyedropper) |
 | Obfuscate | Photoshop blur / marker redaction | Hides private details in images by blurring or covering parts before sharing. | Linux | GUI | GPL-3.0-or-later | 2026-11 | Experimental | [Download](https://apps.gnome.org/Obfuscate/) | [GitLab](https://gitlab.gnome.org/World/obfuscate) |
@@ -16,7 +16,7 @@ Small utilities that make everyday tasks easier.
 
 ### Why choose it
 
-- **EcoPaste** — Fast, searchable clipboard history with favourites.
+- **EcoPaste** — Fast, searchable clipboard history with favorites.
 - **Espanso** — Local-only snippets with no account or cloud.
 - **Eyedropper** — Picks colors and shows many formats for copying.
 - **Obfuscate** — Focused tool for censoring private parts of images.
