@@ -12,7 +12,7 @@ Games, emulators, and game tools for fun.
 | OpenFootManager | Football Manager | A free football management game where you build a squad, negotiate transfers and manage matches through a desktop app. | Windows · macOS · Linux | GUI | GPL-3.0-only | 2026-12 | Beta | [Website](https://openfootmanager.com/) | [GitHub](https://github.com/openfootmanager/openfootmanager) |
 | Plastic | FCEUX | A Nintendo Entertainment System emulator that plays NES game files in a simple desktop window. | Linux | GUI | MIT | 2026-03 | Beta | [Download](https://github.com/Amjad50/plastic/releases) | [GitHub](https://github.com/Amjad50/plastic) |
 | Ruffle | Adobe Flash Player | Plays Flash games and animations in a desktop window or the browser, standing in for the retired Flash plugin. | Windows · macOS · Linux · Web | GUI | MIT OR Apache-2.0 | 2026-12 | Beta | [Website](https://ruffle.rs/downloads) | [GitHub](https://github.com/ruffle-rs/ruffle) |
-| Veloren | Minecraft | An open-world voxel role-playing game where you explore, craft, fight monsters and play with friends online. | Windows · macOS · Linux | GUI | GPL-3.0-or-later | 2026-12 | Beta | [Download](https://veloren.net/download) | [GitLab](https://gitlab.com/veloren/veloren) |
+| Veloren | Cube World | An open-world voxel role-playing game where you explore, craft, fight monsters and play with friends online. | Windows · macOS · Linux | GUI | GPL-3.0-or-later | 2026-12 | Beta | [Download](https://veloren.net/download) | [GitLab](https://gitlab.com/veloren/veloren) |
 
 ### Why choose it
 
