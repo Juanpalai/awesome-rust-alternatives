@@ -4,7 +4,7 @@ A curated catalog of Rust-powered alternatives to the software people use every 
 
 This catalog is for anyone who wants to try something different from the big-name apps: a media player, a photo editor, a file manager, a chat app, or a small tool that makes the computer nicer to use. Every entry is a real, working project with a public repository, an open-source license, and a download page you can visit. "Alternative" here means you can use it for the same everyday job, not that it is a perfect copy.
 
-All 88 entries were checked in **December 2026**.
+All 97 entries were checked in **December 2026**.
 
 ## Why Rust
 
@@ -40,10 +40,10 @@ A few source pages on gitlab.gnome.org return 406 to command-line checkers but o
 | Category | Entries |
 |---|---|
 | 🎬 [Streaming & multimedia](categories/streaming-multimedia.md) | 8 |
-| 🖼️ [Image editing & design](categories/image-editing-design.md) | 6 |
-| 🎞️ [Video & audio](categories/video-audio.md) | 6 |
+| 🖼️ [Image editing & design](categories/image-editing-design.md) | 10 |
+| 🎞️ [Video & audio](categories/video-audio.md) | 7 |
 | 🌐 [Browsers & web](categories/browsers-web.md) | 8 |
-| 📝 [Productivity & office](categories/productivity-office.md) | 9 |
+| 📝 [Productivity & office](categories/productivity-office.md) | 13 |
 | 💬 [Messaging & communication](categories/messaging-communication.md) | 4 |
 | 🎮 [Games & emulators](categories/games-emulators.md) | 8 |
 | 🔒 [Security & privacy](categories/security-privacy.md) | 5 |

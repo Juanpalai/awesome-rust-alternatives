@@ -5,6 +5,7 @@ Editors, recorders, converters, and audio tools for everyday creative work.
 | Rust alternative | Replaces | What it does | Platforms | Interface | License | Last activity | Maturity | Download | Repo |
 |---|---|---|---|---|---|---|---|---|---|
 | Altered Audio Editor | Audacity / Adobe Audition | A multitrack audio editor built for podcast and voiceover work, with recording, cleanup effects and export. | Windows · macOS · Linux | GUI | GPL-3.0-or-later | 2026-12 | Beta | [Website](https://thegcrn.com/altered-editor/) | [GitHub](https://github.com/geekcastradio/altered-audio-editor) |
+| EffectCraft | Adobe After Effects | A motion graphics and compositing studio with compositions, keyframes, effects, 3D cameras and a render queue. | Windows · macOS · Linux · Web | GUI | MIT OR Apache-2.0 | 2026-12 | Experimental | [Website](https://getartcraft.com/apps/effectcraft) | [GitHub](https://github.com/storytold/effectcraft) |
 | FilmCraft | Adobe Premiere Pro / DaVinci Resolve | A professional video editor for cutting, colour and sound, available on desktop and in the browser. | Windows · macOS · Linux · Web | GUI | Apache-2.0 | 2026-12 | Beta | [Website](https://getartcraft.com/apps/filmcraft) | [GitHub](https://github.com/storytold/filmcraft) |
 | fmx | HandBrake / Format Factory | Converts video, audio, images and PDF files between formats with a simple desktop window. | Windows · macOS · Linux | GUI | Apache-2.0 | 2026-12 | Beta | [Website](https://fmx-dun.vercel.app) | [GitHub](https://github.com/sudo-py-dev/fmx) |
 | Kooha | OBS Studio / QuickTime screen recording | Records your screen, a window or a region to a video file with a few clicks. | Linux | GUI | GPL-3.0-or-later | 2026-11 | Stable | [Download](https://flathub.org/apps/io.github.seadve.Kooha) | [GitHub](https://github.com/SeaDve/Kooha) |
@@ -14,6 +15,7 @@ Editors, recorders, converters, and audio tools for everyday creative work.
 ### Why choose it
 
 - **Altered Audio Editor** — Podcast-focused recording, voice cleanup and multitrack editing.
+- **EffectCraft** — After Effects-style compositing without a subscription.
 - **FilmCraft** — Open-source editor with no subscription.
 - **fmx** — One converter for video, audio, images and PDFs.
 - **Kooha** — One-click recording without OBS setup.
@@ -25,6 +27,7 @@ Editors, recorders, converters, and audio tools for everyday creative work.
 - FilmCraft's browser version runs through WebAssembly.
 - ProWave, fmx, and Altered Audio Editor are pre-1.0 releases.
 - Altered Audio Editor changes often; keep backups of important recordings.
+- EffectCraft is an ArtCraft alpha release and does not support After Effects project files or plug-ins.
 
 Data checked: December 2026.
 
