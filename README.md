@@ -10,7 +10,7 @@ All 87 entries were checked in **December 2026**.
 
 - **Fast and responsive.** Rust programs are compiled to native code, so they can feel quick even on older computers.
 - **Memory safe by design.** The language prevents many common classes of bugs without needing a garbage collector.
-- **Small footprint.** Many of these apps use less memory and disk space than their mainstream counterparts.
+- **Small footprint.** Rust apps can be small and self-contained, and several here run comfortably on older machines.
 - **No forced telemetry.** Many projects here collect no usage data by default, and several can work entirely offline.
 
 Some apps use a Rust core together with a desktop framework such as Tauri, or an Electron shell around Rust networking code. The category notes say so when it matters for privacy or for how the app is built.
@@ -24,6 +24,8 @@ Some apps use a Rust core together with a desktop framework such as Tauri, or an
 - **GUI** — a normal window with buttons and menus.
 - **Terminal** — used by typing commands in a text window.
 - **Both** — the app offers a graphical window and a command-line mode.
+
+A few source pages on gitlab.gnome.org return 406 to command-line checkers but open normally in a browser.
 
 **Maturity** is a rough guide, not a promise:
 

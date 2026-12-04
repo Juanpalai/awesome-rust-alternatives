@@ -9,7 +9,7 @@ Editors, recorders, converters, and audio tools for everyday creative work.
 | fmx | HandBrake / Format Factory | Converts video, audio, images and PDF files between formats with a simple desktop window. | Windows · macOS · Linux | GUI | Apache-2.0 | 2026-12 | Beta | [Website](https://fmx-dun.vercel.app) | [GitHub](https://github.com/sudo-py-dev/fmx) |
 | Kooha | OBS Studio / QuickTime screen recording | Records your screen, a window or a region to a video file with a few clicks. | Linux | GUI | GPL-3.0-or-later | 2026-11 | Stable | [Download](https://flathub.org/apps/io.github.seadve.Kooha) | [GitHub](https://github.com/SeaDve/Kooha) |
 | ProWave | FL Studio / Logic Pro | A music-making studio with tracks, MIDI, a piano roll, mixer and built-in synth for recording songs. | Windows · macOS · Linux | GUI | GPL-3.0-only | 2026-12 | Beta | [Website](https://fabox-os.github.io/Pro-Wave/) | [GitHub](https://github.com/fabox-os/Pro-Wave) |
-| Venturi | Adobe Premiere Pro / iMovie | A minimal video editor for cutting and arranging picture and sound on a timeline, built for speed. | Linux · macOS | GUI | GPL-3.0-only | 2026-12 | Beta | [Website](https://venturivideo.github.io/Venturi/) | [GitHub](https://github.com/VenturiVideo/Venturi) |
+| Venturi | Adobe Premiere Pro / iMovie | A minimal video editor for cutting and arranging picture and sound on a timeline, built for speed. | Linux · macOS | GUI | GPL-3.0-or-later | 2026-12 | Beta | [Website](https://venturivideo.github.io/Venturi/) | [GitHub](https://github.com/VenturiVideo/Venturi) |
 
 ### Why choose it
 

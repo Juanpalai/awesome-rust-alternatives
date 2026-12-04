@@ -9,8 +9,8 @@ Desktops, window managers, bars, launchers, and widgets.
 | Eww | Rainmeter / Windows widgets | Builds custom desktop bars and widgets that show weather, battery, music and other live information. | Linux | GUI | MIT | 2026-07 | Beta | [Website](https://elkowar.github.io/eww) | [GitHub](https://github.com/elkowar/eww) |
 | Ironbar | Windows taskbar / Waybar | A customizable bar for Linux desktops with app launchers, clock, battery, volume and workspace controls. | Linux | GUI | MIT | 2026-12 | Beta | [Website](https://ironb.ar) | [GitHub](https://github.com/JakeStanger/ironbar) |
 | LeftWM | Windows Snap / i3 | A lightweight window manager that arranges windows automatically in tiles instead of stacking them. | Linux | GUI | MIT | 2026-11 | Beta | [Website](https://leftwm.org) | [GitHub](https://github.com/leftwm/leftwm) |
-| Niri | Windows Snap layouts / GNOME | A window manager where windows sit in scrolling columns, so nothing overlaps or gets hidden. | Linux | GUI | GPL-3.0-or-later | 2026-12 | Beta | [Website](https://niri-wm.github.io/niri/Getting-Started.html) | [GitHub](https://github.com/YaLTeR/niri) |
-| Paneru | Rectangle / Windows Snap | A tiling window manager for Mac that arranges windows automatically as you open them. | macOS | GUI | MIT | 2026-12 | Beta | [Download](https://github.com/karinushka/paneru/releases) | [GitHub](https://github.com/karinushka/paneru) |
+| Niri | Windows Snap layouts / GNOME | A window manager where windows sit in scrolling columns, so nothing overlaps or gets hidden. | Linux | GUI | GPL-3.0-or-later | 2026-12 | Beta | [Website](https://niri-wm.github.io/niri/Getting-Started.html) | [GitHub](https://github.com/niri-wm/niri) |
+| Paneru | Rectangle / Windows Snap | A tiling window manager for Mac that arranges windows automatically as you open them. | macOS | GUI | MIT | 2026-12 | Beta | [Website](https://github.com/karinushka/paneru) | [GitHub](https://github.com/karinushka/paneru) |
 | Walker | Spotlight / Windows Start search | A fast pop-up launcher for apps, files, calculations and system actions, with themes and plugins. | Linux | GUI | GPL-3.0-only | 2026-12 | Stable | [Download](https://github.com/abenz1267/walker/releases) | [GitHub](https://github.com/abenz1267/walker) |
 
 ### Why choose it
@@ -28,7 +28,7 @@ Desktops, window managers, bars, launchers, and widgets.
 
 - Eww's latest tagged release is from 2024, though development commits continued into 2026.
 - Ironbar, Anyrun, Walker, and Niri are Wayland-only; LeftWM is X11-only.
-- Paneru is installed with cargo and has no app bundle.
+- Paneru requires accessibility permissions; install it with cargo, Homebrew or Nix; there is no app bundle.
 
 Data checked: December 2026.
 
