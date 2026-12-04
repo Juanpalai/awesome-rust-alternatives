@@ -1,4 +1,4 @@
-# 🎮 Games & emulators
+# Games and Emulators
 
 Games, emulators, and game tools for fun.
 
@@ -6,7 +6,7 @@ Games, emulators, and game tools for fun.
 |---|---|---|---|---|---|---|---|---|---|
 | Boytacean | VisualBoyAdvance | A Game Boy and Game Boy Advance emulator that plays handheld classics in a desktop window or in the browser. | Windows · macOS · Linux · Web | GUI | Apache-2.0 | 2026-11 | Beta | [Website](https://boytacean.joao.me) | [GitHub](https://github.com/joamag/boytacean) |
 | Dust (DS) | DeSmuME | A Nintendo DS emulator that runs DS games on a computer or directly in a web browser. | Windows · macOS · Linux · Web | GUI | GPL-3.0-only | 2026-02 | Experimental | [Website](https://dust-ds.netlify.app) | [GitHub](https://github.com/kelpsyberry/dust) |
-| Fish Folk: Jumpy | Duck Game | A fast pixel-art fighting game for two to four players, locally or online, where fish battle with guns and grenades. | Windows · macOS · Linux · Web | GUI | MIT | 2026-01 | Beta | [Website](https://fishfolk.org/games/jumpy/) | [GitHub](https://github.com/fishfolk/jumpy) |
+| Fish Folk: Jumpy | Duck Game | A fast pixel-art fighting game for two to four players, locally or online, where fish battle with guns and grenades. | Windows · macOS · Linux · Web | GUI | MIT OR Apache-2.0 | 2026-01 | Beta | [Website](https://fishfolk.org/games/jumpy/) | [GitHub](https://github.com/fishfolk/jumpy) |
 | gopher64 | Project64 | A Nintendo 64 emulator that runs classic console games on a computer with save states and online multiplayer. | Windows · macOS · Linux · Mobile | GUI | GPL-3.0-only | 2026-12 | Stable | [Website](https://gopher64.com) | [GitHub](https://github.com/gopher64/gopher64) |
 | jgenesis | RetroArch | A multi-console emulator for Sega Genesis, SNES, Master System and Game Gear games with a simple desktop interface. | Windows · Linux · Web | GUI | GPL-3.0-only | 2026-12 | Beta | [Download](https://github.com/jsgroth/jgenesis/releases) | [GitHub](https://github.com/jsgroth/jgenesis) |
 | OpenFootManager | Football Manager | A free football management game where you build a squad, negotiate transfers and manage matches through a desktop app. | Windows · macOS · Linux | GUI | GPL-3.0-only | 2026-12 | Beta | [Website](https://openfootmanager.com/) | [GitHub](https://github.com/openfootmanager/openfootmanager) |

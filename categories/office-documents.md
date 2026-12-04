@@ -1,4 +1,4 @@
-# 📄 Office & documents
+# Office and Documents
 
 Word processors, spreadsheets, slides and PDF tools for home and office.
 

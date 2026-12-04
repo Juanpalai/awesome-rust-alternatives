@@ -1,4 +1,4 @@
-# 🖥️ Desktop & customization
+# Desktop and Customization
 
 Desktop shells, window managers, bars, launchers, widgets, and desktop utilities.
 

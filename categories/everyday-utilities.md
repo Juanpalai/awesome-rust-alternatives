@@ -1,4 +1,4 @@
-# ✨ Everyday utilities
+# Everyday Utilities
 
 Small utilities that make everyday tasks easier.
 

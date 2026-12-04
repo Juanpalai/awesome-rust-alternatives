@@ -1,4 +1,4 @@
-# 🎞️ Video & audio
+# Video and Audio
 
 Editors, recorders, converters, and audio tools for everyday creative work.
 
@@ -8,8 +8,8 @@ Editors, recorders, converters, and audio tools for everyday creative work.
 | Cap | Loom | Records your screen, camera and microphone, then turns the result into a share link or a locally edited video. | Windows · macOS · Linux | GUI | AGPL-3.0-only | 2026-12 | Beta | [Website](https://cap.so/download) | [GitHub](https://github.com/CapSoftware/Cap) |
 | Concat | CapCut | Edits video with multi-track cutting, auto-captions, effects, keyframes and 4K export, without watermarks or an account. | Windows · macOS · Linux · Mobile | GUI | AGPL-3.0-or-later | 2026-12 | Experimental | [Website](https://concatapp.com/) | [GitHub](https://github.com/jub0t/Concat) |
 | EffectCraft | Adobe After Effects | A motion graphics and compositing studio with compositions, keyframes, effects, 3D cameras and a render queue. | Windows · macOS · Linux · Web | GUI | MIT OR Apache-2.0 | 2026-12 | Experimental | [Website](https://getartcraft.com/apps/effectcraft) | [GitHub](https://github.com/storytold/effectcraft) |
-| FilmCraft | Adobe Premiere Pro / DaVinci Resolve | A professional video editor for cutting, colour and sound, available on desktop and in the browser. | Windows · macOS · Linux · Web | GUI | Apache-2.0 | 2026-12 | Beta | [Website](https://getartcraft.com/apps/filmcraft) | [GitHub](https://github.com/storytold/filmcraft) |
-| fmx | HandBrake / Format Factory | Converts video, audio, images and PDF files between formats with a simple desktop window. | Windows · macOS · Linux | GUI | Apache-2.0 | 2026-12 | Beta | [Website](https://fmx-dun.vercel.app) | [GitHub](https://github.com/sudo-py-dev/fmx) |
+| FilmCraft | Adobe Premiere Pro / DaVinci Resolve | A professional video editor for cutting, colour and sound, available on desktop and in the browser. | Windows · macOS · Linux · Web | GUI | MIT OR Apache-2.0 | 2026-12 | Beta | [Website](https://getartcraft.com/apps/filmcraft) | [GitHub](https://github.com/storytold/filmcraft) |
+| fmx | HandBrake / Format Factory | Converts video, audio, images and PDF files between formats with a simple desktop window. | Windows · macOS · Linux | GUI | MIT OR Apache-2.0 | 2026-12 | Beta | [Website](https://fmx-dun.vercel.app) | [GitHub](https://github.com/sudo-py-dev/fmx) |
 | Gyroflow | Adobe Premiere Pro Warp Stabilizer / Mercalli | Stabilises shaky action-camera footage using gyroscope data, with lens correction and rolling-shutter removal. | Windows · macOS · Linux · Mobile | GUI | GPL-3.0-only | 2026-12 | Stable | [Website](https://gyroflow.xyz/) | [GitHub](https://github.com/gyroflow/gyroflow) |
 | Kooha | OBS Studio / QuickTime screen recording | Records your screen, a window or a region to a video file with a few clicks. | Linux | GUI | GPL-3.0-or-later | 2026-11 | Stable | [Download](https://flathub.org/apps/io.github.seadve.Kooha) | [GitHub](https://github.com/SeaDve/Kooha) |
 | ProWave | FL Studio / Logic Pro | A music-making studio with tracks, MIDI, a piano roll, mixer and built-in synth for recording songs. | Windows · macOS · Linux | GUI | GPL-3.0-only | 2026-12 | Beta | [Website](https://fabox-os.github.io/Pro-Wave/) | [GitHub](https://github.com/fabox-os/Pro-Wave) |

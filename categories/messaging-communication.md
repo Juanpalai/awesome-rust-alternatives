@@ -1,4 +1,4 @@
-# 💬 Messaging & communication
+# Messaging and Communication
 
 Chat, calls, and direct file transfer. This is a short list: few mature Rust chat clients exist today, so we list only the six that met the bar.
 

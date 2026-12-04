@@ -1,4 +1,4 @@
-# 🎵 Music players
+# Music Players
 
 Native players for local libraries, streaming services and home servers.
 

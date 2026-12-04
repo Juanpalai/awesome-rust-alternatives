@@ -1,11 +1,11 @@
-# ⌨️ Terminals & shells
+# Terminals and Shells
 
 Terminal emulators, shells, prompts and multiplexers for a faster command line.
 
 | Rust alternative | Replaces | What it does | Platforms | Interface | License | Last activity | Maturity | Download | Repo |
 |---|---|---|---|---|---|---|---|---|---|
 | Alacritty | Windows Terminal / iTerm2 | A fast GPU-accelerated terminal emulator with no tabs or splits, configured through a simple text file. | Windows · macOS · Linux | Terminal | Apache-2.0 | 2026-12 | Beta | [Website](https://alacritty.org) | [GitHub](https://github.com/alacritty/alacritty) |
-| Atuin | bash history / Ctrl+R | Replaces shell history with a searchable, encrypted database synced across machines. | Windows · macOS · Linux | Terminal | MIT | 2026-12 | Stable | [Website](https://atuin.sh/) | [GitHub](https://github.com/atuinsh/atuin) |
+| Atuin | bash history / Ctrl+R | A searchable, encrypted shell history that syncs across machines. | Windows · macOS · Linux | Terminal | MIT | 2026-12 | Stable | [Website](https://atuin.sh/) | [GitHub](https://github.com/atuinsh/atuin) |
 | fish | bash / zsh | A user-friendly shell with autosuggestions, syntax highlighting and simple scripting, rewritten in Rust. | Linux · macOS | Terminal | GPL-2.0-only | 2026-12 | Stable | [Website](https://fishshell.com/) | [GitHub](https://github.com/fish-shell/fish-shell) |
 | Nushell | bash / zsh | A shell that treats command output as structured tables you can filter, sort and export. | Windows · macOS · Linux | Terminal | MIT | 2026-12 | Beta | [Website](https://www.nushell.sh/) | [GitHub](https://github.com/nushell/nushell) |
 | Rio | Windows Terminal / iTerm2 | A GPU-accelerated terminal emulator with tabs, splits and a web-rendered interface for desktops and browsers. | Windows · macOS · Linux | Terminal | MIT | 2026-12 | Beta | [Website](https://rioterm.com/) | [GitHub](https://github.com/raphamorim/rio) |

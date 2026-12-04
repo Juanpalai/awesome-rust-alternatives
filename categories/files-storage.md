@@ -1,4 +1,4 @@
-# 📁 Files & storage
+# Files and Storage
 
 File managers, cleaners, and backup tools.
 

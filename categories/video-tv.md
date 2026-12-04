@@ -1,4 +1,4 @@
-# 📺 Video, TV & media centres
+# Video, TV and Media Centres
 
 Players and media centres for films, live TV, cloud gaming and home servers.
 
