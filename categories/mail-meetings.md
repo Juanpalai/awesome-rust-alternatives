@@ -1,4 +1,4 @@
-# 📧 Mail & meetings
+# Mail and Meetings
 
 Desktop mail clients and local meeting transcription.
 

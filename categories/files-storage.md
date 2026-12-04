@@ -1,4 +1,4 @@
-# 📁 Files & storage
+# Files and Storage
 
 File managers, cleaners, and backup tools.
 
@@ -10,7 +10,7 @@ File managers, cleaners, and backup tools.
 | RustyFiles | Windows Explorer / Finder | A file manager for Windows and macOS built to stay responsive with very large folders, with tabs and dual panes. | Windows · macOS | GUI | MIT | 2026-12 | Beta | [Website](https://rustyfiles.com) | [GitHub](https://github.com/gelenmedya/rustyfiles) |
 | Spacedrive | Windows Explorer / Finder | A file manager that brings local drives and cloud accounts together in one window with search and previews. | Windows · macOS · Linux | GUI | Apache-2.0 | 2026-12 | Beta | [Website](https://spacedrive.com) | [GitHub](https://github.com/spacedriveapp/spacedrive) |
 | SquirrelDisk | WinDirStat | A disk space analyzer that shows folders and files as a visual map so you can see what is taking up room. | Windows · macOS · Linux | GUI | AGPL-3.0-only | 2026-10 | Stable | [Website](https://www.squirreldisk.com) | [GitHub](https://github.com/adileo/squirreldisk) |
-| Strata | Files / Dolphin | A fast file manager for Linux with column navigation, instant search and previews, designed for keyboard use. | Linux | GUI | MIT | 2026-12 | Beta | [Website](https://stratafiles.io/) | [GitHub](https://github.com/lgse/strata) |
+| Strata | Files / Dolphin | A fast file manager for Linux with column navigation, instant search and previews, designed for keyboard use. | Linux | GUI | MIT | 2026-11 | Beta | [Website](https://stratafiles.io/) | [GitHub](https://github.com/lgse/strata) |
 
 ### Why choose it
 

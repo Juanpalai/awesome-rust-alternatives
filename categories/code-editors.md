@@ -1,4 +1,4 @@
-# ✏️ Code editors
+# Code Editors
 
 Fast code editors with built-in language support and modern workflows.
 

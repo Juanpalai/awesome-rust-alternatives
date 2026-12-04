@@ -1,0 +1,111 @@
+name: Propose a project
+description: Suggest a Rust alternative for the catalog.
+title: "Add <project name>"
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting a project. Read the [inclusion criteria](https://github.com/Juanpalai/awesome-rust-alternatives/blob/main/contributing.md#what-qualifies) before submitting. If you are unsure whether the project qualifies, open this issue first.
+  - type: input
+    id: name
+    attributes:
+      label: Project name
+      placeholder: Yazi
+    validations:
+      required: true
+  - type: input
+    id: repo
+    attributes:
+      label: Repository URL
+      description: The public repository of the original project, not a fork or mirror.
+      placeholder: https://github.com/owner/project
+    validations:
+      required: true
+  - type: input
+    id: replaces
+    attributes:
+      label: Replaces
+      description: One or two well-known programs that ordinary people use for the same job.
+      placeholder: ranger / Midnight Commander
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What it does
+      description: One plain sentence, at most 25 words, without jargon or marketing language.
+      placeholder: A fast terminal file manager with previews, tabs and asynchronous file operations.
+    validations:
+      required: true
+  - type: input
+    id: license
+    attributes:
+      label: License (SPDX identifier)
+      description: Confirm the identifier from the repository's license file.
+      placeholder: MIT
+    validations:
+      required: true
+  - type: input
+    id: activity
+    attributes:
+      label: Last activity (YYYY-MM)
+      description: The later of the latest release and the latest commit.
+      placeholder: 2026-12
+    validations:
+      required: true
+  - type: dropdown
+    id: platforms
+    attributes:
+      label: Platforms
+      description: Select only the systems the project officially supports.
+      multiple: true
+      options:
+        - Windows
+        - macOS
+        - Linux
+        - Web
+        - Mobile
+    validations:
+      required: true
+  - type: dropdown
+    id: interface
+    attributes:
+      label: Interface
+      options:
+        - GUI
+        - Terminal
+        - Both
+    validations:
+      required: true
+  - type: input
+    id: category
+    attributes:
+      label: Category
+      description: Choose the page that matches the app's main everyday job, not the technology behind it.
+      placeholder: Terminal Files and Backups
+    validations:
+      required: true
+  - type: input
+    id: download
+    attributes:
+      label: Download page
+      description: The official download or install page. Use the repository only if no other page exists.
+      placeholder: https://example.com/download
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: The project is written mainly in Rust.
+          required: true
+        - label: The repository is public and is the original project.
+          required: true
+        - label: The license is confirmed from the license file.
+          required: true
+        - label: The download link works and offers the app.
+          required: true
+        - label: The platforms and interface are confirmed, not assumed.
+          required: true

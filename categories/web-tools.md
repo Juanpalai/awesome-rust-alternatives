@@ -1,4 +1,4 @@
-# 🌐 Web tools
+# Web Tools
 
 Feed readers, download managers, and browser-profile tools for daily web use.
 

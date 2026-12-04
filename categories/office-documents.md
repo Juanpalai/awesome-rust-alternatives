@@ -1,4 +1,4 @@
-# 📄 Office & documents
+# Office and Documents
 
 Word processors, spreadsheets, slides and PDF tools for home and office.
 
@@ -10,7 +10,7 @@ Word processors, spreadsheets, slides and PDF tools for home and office.
 | ibisOffice | Microsoft Office / LibreOffice | An office suite that opens, edits and saves Word, Excel and PowerPoint files with close visual fidelity. | Windows · macOS · Linux · Web | GUI | AGPL-3.0-only | 2026-11 | Beta | [Website](https://ibisjp.github.io/ibis-office/) | [GitHub](https://github.com/ibisjp/ibis-office) |
 | Miro | Adobe Acrobat Reader | A PDF viewer with tabs, bookmarks, search and presentation mode for reading long documents. | Windows | GUI | AGPL-3.0-only | 2026-10 | Beta | [Download](https://github.com/vincent-uden/miro/releases/latest) | [GitHub](https://github.com/vincent-uden/miro) |
 | PdfCraft | Adobe Acrobat | A PDF reader and editor for reading, organizing, combining, splitting and securing documents, including encrypted files. | Windows · macOS · Linux · Web | GUI | MIT OR Apache-2.0 | 2026-12 | Experimental | [Website](https://getartcraft.com/apps/pdfcraft) | [GitHub](https://github.com/storytold/pdfcraft) |
-| Velotype | Typora / Microsoft Word | A fast Markdown editor with a live preview and a distraction-free writing window. | Windows · macOS · Linux | GUI | Apache-2.0 | 2026-12 | Beta | [Download](https://github.com/manyougz/velotype/releases/latest) | [GitHub](https://github.com/manyougz/velotype) |
+| Velotype | Typora / Microsoft Word | A fast Markdown editor with a live preview and a distraction-free writing window. | Windows · macOS · Linux | GUI | Apache-2.0 | 2026-10 | Beta | [Download](https://github.com/manyougz/velotype/releases/latest) | [GitHub](https://github.com/manyougz/velotype) |
 | WordCraft | Microsoft Word | A word processor with the ribbon, styles, tables, track changes, references and mail merge that reads and writes .docx files. | Windows · macOS · Linux · Web | GUI | MIT OR Apache-2.0 | 2026-12 | Experimental | [Website](https://getartcraft.com/apps/wordcraft) | [GitHub](https://github.com/storytold/wordcraft) |
 
 ### Why choose it

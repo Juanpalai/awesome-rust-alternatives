@@ -1,11 +1,11 @@
-# ⌨️ Terminals & shells
+# Terminals and Shells
 
 Terminal emulators, shells, prompts and multiplexers for a faster command line.
 
 | Rust alternative | Replaces | What it does | Platforms | Interface | License | Last activity | Maturity | Download | Repo |
 |---|---|---|---|---|---|---|---|---|---|
 | Alacritty | Windows Terminal / iTerm2 | A fast GPU-accelerated terminal emulator with no tabs or splits, configured through a simple text file. | Windows · macOS · Linux | Terminal | Apache-2.0 | 2026-12 | Beta | [Website](https://alacritty.org) | [GitHub](https://github.com/alacritty/alacritty) |
-| Atuin | bash history / Ctrl+R | Replaces shell history with a searchable, encrypted database synced across machines. | Windows · macOS · Linux | Terminal | MIT | 2026-12 | Stable | [Website](https://atuin.sh/) | [GitHub](https://github.com/atuinsh/atuin) |
+| Atuin | bash history / Ctrl+R | A searchable, encrypted shell history that syncs across machines. | Windows · macOS · Linux | Terminal | MIT | 2026-12 | Stable | [Website](https://atuin.sh/) | [GitHub](https://github.com/atuinsh/atuin) |
 | fish | bash / zsh | A user-friendly shell with autosuggestions, syntax highlighting and simple scripting, rewritten in Rust. | Linux · macOS | Terminal | GPL-2.0-only | 2026-12 | Stable | [Website](https://fishshell.com/) | [GitHub](https://github.com/fish-shell/fish-shell) |
 | Nushell | bash / zsh | A shell that treats command output as structured tables you can filter, sort and export. | Windows · macOS · Linux | Terminal | MIT | 2026-12 | Beta | [Website](https://www.nushell.sh/) | [GitHub](https://github.com/nushell/nushell) |
 | Rio | Windows Terminal / iTerm2 | A GPU-accelerated terminal emulator with tabs, splits and a web-rendered interface for desktops and browsers. | Windows · macOS · Linux | Terminal | MIT | 2026-12 | Beta | [Website](https://rioterm.com/) | [GitHub](https://github.com/raphamorim/rio) |
@@ -28,7 +28,7 @@ Terminal emulators, shells, prompts and multiplexers for a faster command line.
 
 - WezTerm has no tagged release since 2024-02; nightly builds are current, and its Cargo manifests omit an SPDX field while `LICENSE.md` is plainly MIT.
 - Alacritty has no tabs or splits; pair it with a multiplexer for panes.
-- fish has no native Windows build; Windows users run it under WSL. Its bundled components carry other licences (LGPL-2.0-or-later, MIT and PSF-2.0) in addition to GPL-2.0-only.
+- fish has no native Windows build; Windows users run it under WSL. Its bundled components carry other licenses (LGPL-2.0-or-later, MIT and PSF-2.0) in addition to GPL-2.0-only.
 - Nushell is pre-1.0 and occasionally changes command syntax.
 - Atuin sync needs an Atuin account or a self-hosted server.
 - Zellij is pre-1.0, and its configuration can change between releases.

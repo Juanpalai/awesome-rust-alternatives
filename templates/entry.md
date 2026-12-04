@@ -1,6 +1,6 @@
 # Entry template
 
-Copy the row below into the category page, then replace the example values with verified facts.
+Copy the row below into the category page and the entry into the matching README section, then replace the example values with verified facts.
 
 ## Table row
 
@@ -25,6 +25,14 @@ Rules for the row:
 - Use `[GitHub](url)`, `[GitLab](url)`, `[Codeberg](url)`, or `[Repo](url)` for the repository.
 - Keep the description to 25 words or fewer and the reason to 12 words or fewer.
 
+## README entry
+
+```markdown
+- [Spacedrive](https://github.com/spacedriveapp/spacedrive) - A file manager that brings local drives and cloud accounts together in one window with search and previews. Alternative to Windows Explorer and Finder.
+```
+
+The README entry goes in the matching category section, in alphabetical order. It uses the repository URL and the same description as the table row, followed by `Alternative to X.` for the program or programs the project replaces.
+
 ## Why choose it bullet
 
 ```markdown
@@ -47,4 +55,6 @@ Filled-in example:
 - [ ] Interface is confirmed as GUI, Terminal, or Both.
 - [ ] Description is understandable without technical background.
 - [ ] Row is in the correct alphabetical position and has 10 cells.
+- [ ] README entry is in the matching category section, in alphabetical order.
+- [ ] The category count and the total in the README Footnotes and `docs/about.md` are updated.
 - [ ] `Why choose it` bullet is factual and contains no marketing language.
