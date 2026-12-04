@@ -1,0 +1,53 @@
+name: Report a broken link
+description: Report a dead, redirected or incorrect link in the catalog.
+title: "Broken link: <page or entry>"
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a broken link. A 406 from `gitlab.gnome.org` is a known false positive for command-line checkers; please confirm the page opens in a browser before reporting it.
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      description: The category page or README section where the link appears.
+      placeholder: categories/terminal-files-backups.md
+    validations:
+      required: true
+  - type: input
+    id: entry
+    attributes:
+      label: Entry name
+      placeholder: Yazi
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Broken URL
+      placeholder: https://example.com/dead-link
+    validations:
+      required: true
+  - type: input
+    id: replacement
+    attributes:
+      label: Correct URL (if known)
+      placeholder: https://example.com/new-link
+  - type: textarea
+    id: details
+    attributes:
+      label: What happens?
+      description: Paste the status code or a short description. Screenshots are welcome.
+      placeholder: The page returns 404 in a browser.
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: I checked the link in a browser, not only with a command-line tool.
+          required: true
+        - label: The link still appears in the current version of the catalog.
+          required: true

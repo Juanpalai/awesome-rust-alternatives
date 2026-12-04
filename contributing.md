@@ -1,10 +1,10 @@
-# Contributing to RustAlternatives
+# Contributing to Awesome Rust Alternatives
 
 Thank you for helping. This catalog only works if every entry is true, current, and easy for a non-technical person to understand. Small, careful contributions are more useful than large ones.
 
 ## Welcome
 
-RustAlternatives is a list of everyday apps written mainly in Rust. It is read by people who want a photo editor, a file manager, a media player, or a chat app that is not the one they already know. Most readers never open the source code; they just want to know whether a program is real, maintained, and safe to try.
+Awesome Rust Alternatives is a list of everyday apps written mainly in Rust. It is read by people who want a photo editor, a file manager, a media player, or a chat app that is not the one they already know. Most readers never open the source code; they just want to know whether a program is real, maintained, and safe to try.
 
 That is why every contribution here is about accuracy and clear writing, not about code. A fixed download link or a corrected platform list is as valuable as a new entry.
 
@@ -35,7 +35,7 @@ You can also review someone else's pull request, answer a question in an issue, 
 
 ## Before you start
 
-- **Search first.** Look through the category pages and the README table. If the project is already listed, improve that row instead of adding a second one.
+- **Search first.** Look through the README and the category pages. If the project is already listed, improve that entry and its row instead of adding a second one.
 - **One entry per pull request.** This keeps review simple and makes a mistake easy to revert. A separate pull request for a category proposal or a bulk correction is fine.
 - **You do not need permission to open an issue.** If you are unsure whether a project qualifies, ask there before doing the work.
 - **Check open pull requests.** Someone may already be adding the same app. A short comment is better than a duplicate.
@@ -79,7 +79,7 @@ Each entry goes on the page that matches the app's main everyday job, not the te
 | Changes how the desktop looks or behaves: shells, window managers, bars, launchers, widgets | [Desktop & customization](categories/desktop-customization.md) | Niri |
 | Does one small everyday job: clipboard, snippets, colour picking, screenshots, small system helpers | [Everyday utilities](categories/everyday-utilities.md) | Espanso |
 
-The category pages are the source of truth for their own scope. Read the short introduction at the top of a page before choosing it.
+The README is the main list. The category pages are the detailed reference for their own scope, and the two must stay in sync. Read the short introduction at the top of a page before choosing it.
 
 ## Add a project step by step
 
@@ -93,9 +93,9 @@ This route needs only a browser and a GitHub account.
 2. In your fork, open the category page, for example `categories/terminal-files-backups.md`.
 3. Press the pencil icon to edit the file.
 4. Add the row in alphabetical position, add the matching `Why choose it` bullet, and add a note only if there is a real caveat.
-5. Scroll down and write a short commit message, such as `Add Yazi to terminal files`.
-6. Choose **Create a new branch for this commit and start a pull request**, then press **Propose changes**.
-7. Give the pull request a clear title, fill in the checklist, and press **Create pull request**.
+5. Open `README.md`, find the matching category section, and add the entry in alphabetical position: `- [Name](repo) - Description. Alternative to X.`
+6. Update the category count and the total in the README Footnotes.
+7. Commit both files to the same branch, then open the pull request with a clear title and the completed checklist.
 
 If you cannot edit the file, you can still open an issue with the row text and a maintainer or another contributor can apply it.
 
@@ -107,8 +107,8 @@ Use this route if you already have Git installed and prefer an editor.
 2. Clone your fork and enter the folder:
 
    ```bash
-   git clone https://github.com/YOUR-USERNAME/RustAlternatives.git
-   cd RustAlternatives
+   git clone https://github.com/YOUR-USERNAME/awesome-rust-alternatives.git
+   cd awesome-rust-alternatives
    ```
 
 3. Create a branch with a short, descriptive name:
@@ -117,16 +117,16 @@ Use this route if you already have Git installed and prefer an editor.
    git switch -c add-yazi
    ```
 
-4. Edit the category page, then check the diff:
+4. Edit the category page and `README.md`, then check the diff:
 
    ```bash
    git diff
    ```
 
-5. Commit the change:
+5. Commit the changes:
 
    ```bash
-   git add categories/terminal-files-backups.md
+   git add README.md categories/terminal-files-backups.md
    git commit -m "Add Yazi to terminal files"
    ```
 
@@ -138,7 +138,7 @@ Use this route if you already have Git installed and prefer an editor.
 
 7. Open the repository page on GitHub and follow the **Compare & pull request** link. Describe the change, fill in the checklist, and submit.
 
-If the project adds a new page or changes a count, include the README edit in the same branch.
+If the project adds a new page or changes a count, include the README and Footnotes edits in the same branch.
 
 ### What to write in the row, the bullet, and the notes
 
@@ -173,13 +173,19 @@ Do not repeat the description in the notes, and do not add general praise.
 
 ### Update the README counts
 
-The README table lists every category with its number of entries. When you add a row, update that number in the same pull request. For example, if Terminal files & backups goes from 6 to 7 entries:
+The README Footnotes list every category with its number of entries and the total. When you add a row, update the matching category count and the total in the same pull request. For example, if Terminal Files and Backups goes from 6 to 7 entries, change:
 
 ```markdown
-| 🗂️ [Terminal files & backups](categories/terminal-files-backups.md) | 7 |
+[Terminal Files and Backups](categories/terminal-files-backups.md) (6)
 ```
 
-The catalog currently has 143 entries across 18 pages. The line `All 143 entries were checked in **December 2026**.` must match the real total, so change it to the new number in the same pull request. Never edit the count without adding the entry, and never add the entry without editing the count.
+to:
+
+```markdown
+[Terminal Files and Backups](categories/terminal-files-backups.md) (7)
+```
+
+The catalog currently has 143 entries across 18 pages. The line `143 entries across 18 categories.` in the README Footnotes and the line `All 143 entries were checked in **December 2026**.` in [docs/about.md](docs/about.md) must match the real total. Change both in the same pull request. Never edit a count without adding the entry, and never add the entry without editing the counts.
 
 ## Required data
 
@@ -259,8 +265,9 @@ It checks that:
 - each `Why choose it` bullet is 12 words or fewer;
 - no project name appears twice across all pages;
 - every page has a `Data checked:` line and the `[Back to the catalog](../README.md)` link;
-- the README links every category page with the correct count;
-- the total in `All N entries` matches the sum of the pages.
+- every category section in the README exists and matches the category pages;
+- every category row has a matching README entry, and every README entry has a matching row;
+- every category count in the README Footnotes matches the page, and the total matches the sum of the pages.
 
 A passing run ends with:
 
@@ -276,8 +283,10 @@ If it ends with `FAIL`, each problem is printed on its own line as `file:line: m
 - `description 27 words` — shorten the sentence.
 - `bullet 'X' 14 words` — shorten the reason.
 - `duplicate 'X'` — the project is already listed, possibly under another name.
-- `README: ... says 7, page has 6` — update the count in the README table.
-- `README: says 143 entries, catalog has 144` — update the total line.
+- `README: ... says 7, page has 6` — update the count in the README Footnotes.
+- `README: says 143 entries, catalog has 144` — update the total line in the README Footnotes and in `docs/about.md`.
+- `README: missing entry for 'X'` — add the matching entry to the README category section.
+- `README: entry 'X' has no category row` — add the matching row to the category page, or remove the stale entry.
 
 The checker does not confirm that a fact is true. It cannot tell whether a download page works, a license is correct, or a platform is supported; those still need the manual checks above.
 
@@ -294,7 +303,7 @@ Open an issue before creating a page, and include:
 - the closest existing page and why these apps do not fit it;
 - whether the new page would take entries from an existing page or add new ones.
 
-A maintainer will reply with a decision or a suggestion to widen an existing page. If the category is accepted, the pull request should add the page in `categories/`, add its row to the README table with the correct count, update the total, and make sure the new page follows the same structure as the others: title, short introduction, table, `Why choose it`, `Notes`, `Data checked: December 2026.`, and the back link.
+A maintainer will reply with a decision or a suggestion to widen an existing page. If the category is accepted, the pull request should add the page in `categories/`, add a matching H2 section with its entries to the README, add a link with the correct count to the README Footnotes, update the total, and make sure the new page follows the same structure as the others: title, short introduction, table, `Why choose it`, `Notes`, `Data checked: December 2026.`, and the back link.
 
 ## Review process
 
@@ -303,16 +312,16 @@ A maintainer will check the facts, the links, the license, and the writing. Revi
 - **What is checked:** the repository is the original project, the license is correct, the activity date is current, the download link works, the platforms and interface are accurate, the row has 10 cells, and the text is plain English.
 - **A change request is normal.** It is part of the review, not a rejection. A maintainer may ask you to shorten a description, move a row, or verify one link again.
 - **No review time is promised.** This is a volunteer project, so please be patient and keep the discussion in the pull request.
-- **After the merge:** the entry becomes part of the catalog, and the README counts are updated with it. A later correction is still welcome; open a new issue or pull request with the evidence.
+- **After the merge:** the entry becomes part of the catalog, and the README entry and counts are updated with it. A later correction is still welcome; open a new issue or pull request with the evidence.
 - **Removal is possible.** If a project stops qualifying, for example because it is no longer maintained or its repository disappears, it may be removed even if it was listed before.
 
 ## Style rules
 
 - Write in English, in a warm and neutral tone.
 - Use plain words. Avoid hype, superlatives, and phrases such as "revolutionary" or "game-changing".
-- Keep the description to one sentence. Say what the app does, not how it is built.
-- Use sentence case for headings and table text.
-- Do not add badges, images, tracking links, or affiliate links.
+- Keep the table description to one sentence. Say what the app does, not how it is built.
+- Use sentence case for table text and body text. Category headings use title case.
+- Do not add badges, images, tracking links, or affiliate links to entries or category pages. The README uses only the official awesome badge.
 - Escape a pipe character as `\|` if it ever appears in text.
 - Do not use HTML in table cells.
 
