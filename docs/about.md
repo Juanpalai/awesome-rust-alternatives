@@ -2,7 +2,7 @@
 
 This catalog is for anyone who wants to try something different from the big-name apps: a media player, a photo editor, a file manager, a chat app, or a small tool that makes the computer nicer to use. Every entry is a real, working project with a public repository, an open-source license, and a download page you can visit. "Alternative" here means you can use it for the same everyday job, not that it is a perfect copy.
 
-All 143 entries were checked in **December 2026**.
+All 144 entries were checked in **December 2026**.
 
 ## Why Rust
 
