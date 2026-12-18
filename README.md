@@ -58,6 +58,7 @@ A curated list of open-source alternatives to everyday software, written in Rust
 - [dust](https://github.com/bootandy/dust) - Shows which folders use the most disk space as an easy-to-read tree. Alternative to du.
 - [eza](https://github.com/eza-community/eza) - Lists files with colors, icons, Git status and readable sizes. Alternative to ls.
 - [fd](https://github.com/sharkdp/fd) - Finds files and folders by name using simple patterns and sensible defaults. Alternative to find.
+- [Gelato](https://github.com/usegelato/gelato) - Installs, updates and removes Windows apps using the same commands and app collections as Scoop. Alternative to Scoop.
 - [GitUI](https://github.com/gitui-org/gitui) - A keyboard-driven terminal client for browsing Git history, staging changes and committing. Alternative to GitHub Desktop and Sourcetree.
 - [gping](https://github.com/orf/gping) - Ping hosts and draw live latency graphs in the terminal. Alternative to ping.
 - [Kanata](https://github.com/jtroo/kanata) - Remaps keys and builds layered keyboard layouts with home-row mods, macros, tap-hold and mouse actions. Alternative to Karabiner-Elements and AutoHotkey.
@@ -226,13 +227,13 @@ Contributions are welcome. Read the [contribution guidelines](contributing.md) b
 
 ## Footnotes
 
-143 entries across 18 categories. Data checked: December 2026.
+144 entries across 18 categories. Data checked: December 2026.
 
 [About this catalog](docs/about.md) explains why Rust, how to read the detailed entries, and highlights.
 
 Detailed entries by area:
 
-Core tools: [Terminals and Shells](categories/terminals-shells.md) (8), [Code Editors](categories/code-editors.md) (3), [Terminal Files and Backups](categories/terminal-files-backups.md) (6), [Power Users](categories/power-users.md) (17), [Files and Storage](categories/files-storage.md) (7), [Music Players](categories/music-players.md) (7).
+Core tools: [Terminals and Shells](categories/terminals-shells.md) (8), [Code Editors](categories/code-editors.md) (3), [Terminal Files and Backups](categories/terminal-files-backups.md) (6), [Power Users](categories/power-users.md) (18), [Files and Storage](categories/files-storage.md) (7), [Music Players](categories/music-players.md) (7).
 
 Media and documents: [Video, TV and Media Centers](categories/video-tv.md) (6), [Video and Audio](categories/video-audio.md) (10), [Image Editing and Design](categories/image-editing-design.md) (11), [Office and Documents](categories/office-documents.md) (8), [Mail and Meetings](categories/mail-meetings.md) (5), [Notes and Reading](categories/notes-reading.md) (4).
 
