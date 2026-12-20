@@ -52,7 +52,7 @@ A project can be listed when all of these are true:
 - It is not a library, framework, or developer SDK. Graphical apps are preferred. Command-line tools belong in Terminals & shells, Terminal files & backups or Power users, and a terminal-interface editor may sit in Code editors.
 - It is not a fork presented as an original project, and it is not already listed under another name.
 
-The December 2026 expansion prioritized projects with 2,000 or more GitHub stars. That was a criterion for this stage of the catalog, not a permanent rule. A smaller project can still qualify when it is a clear, useful alternative with a public repository and a confirmed license.
+The default minimum is 2,000 GitHub stars. A smaller project can still qualify when it is a clear, useful alternative with a public repository and a confirmed license; the pull request should say why it is an exception.
 
 ## Choose the right category
 
@@ -79,7 +79,7 @@ Each entry goes on the page that matches the app's main everyday job, not the te
 | Changes how the desktop looks or behaves: shells, window managers, bars, launchers, widgets | [Desktop & customization](categories/desktop-customization.md) | Niri |
 | Does one small everyday job: clipboard, snippets, color picking, screenshots, small system helpers | [Everyday utilities](categories/everyday-utilities.md) | Espanso |
 
-The README is the main list. The category pages are the detailed reference for their own scope, and the two must stay in sync. Read the short introduction at the top of a page before choosing it.
+The README is the main list. The category pages are the detailed reference for their own scope. Both are generated from one data file, `data/catalog.json`, so they cannot drift apart. Read the short introduction at the top of a page before choosing it.
 
 ## Add a project step by step
 
@@ -90,14 +90,12 @@ The example below adds one entry to [Terminal files & backups](categories/termin
 This route needs only a browser and a GitHub account.
 
 1. Open the repository and press **Fork** to make your own copy.
-2. In your fork, open the category page, for example `categories/terminal-files-backups.md`.
-3. Press the pencil icon to edit the file.
-4. Add the row in alphabetical position, add the matching `Why choose it` bullet, and add a note only if there is a real caveat.
-5. Open `README.md`, find the matching category section, and add the entry in alphabetical position: `- [Name](repo) - Description. Alternative to X.`
-6. Update the category count and the total in the README Footnotes.
-7. Commit both files to the same branch, then open the pull request with a clear title and the completed checklist.
+2. In your fork, open `data/catalog.json`, the single data file for the whole catalog.
+3. Press the pencil icon and copy an existing entry in the `entries` list as a model. Fill in the fields from `templates/entry.md`, including `stars` and `category` (the page file name, for example `terminal-files-backups.md`).
+4. Add a `why` reason (12 words or fewer) and a `note` only if there is a real caveat.
+5. Commit to a branch and open the pull request with a clear title and the completed checklist. Say in the description that you did not regenerate the pages: a maintainer will run `python3 tools/build_catalog.py` and push the result to your branch.
 
-If you cannot edit the file, you can still open an issue with the row text and a maintainer or another contributor can apply it.
+If you cannot edit the file, you can still open an issue with the project details and a maintainer or another contributor can apply it.
 
 ### Option B: work locally with Git
 
@@ -117,16 +115,17 @@ Use this route if you already have Git installed and prefer an editor.
    git switch -c add-yazi
    ```
 
-4. Edit the category page and `README.md`, then check the diff:
+4. Add the entry to `data/catalog.json`, regenerate the pages, then check the diff:
 
    ```bash
+   python3 tools/build_catalog.py
    git diff
    ```
 
 5. Commit the changes:
 
    ```bash
-   git add README.md categories/terminal-files-backups.md
+   git add data categories README.md docs
    git commit -m "Add Yazi to terminal files"
    ```
 
@@ -138,7 +137,7 @@ Use this route if you already have Git installed and prefer an editor.
 
 7. Open the repository page on GitHub and follow the **Compare & pull request** link. Describe the change, fill in the checklist, and submit.
 
-If the project adds a new page or changes a count, include the README and Footnotes edits in the same branch.
+The generated pages, counts and Highlights are included in the same branch because the build script writes them.
 
 ### What to write in the row, the bullet, and the notes
 
@@ -171,21 +170,9 @@ The reason must be factual, 12 words or fewer, and already visible in the projec
 
 Do not repeat the description in the notes, and do not add general praise.
 
-### Update the README counts
+### Counts and Highlights
 
-The README Footnotes list every category with its number of entries and the total. When you add a row, update the matching category count and the total in the same pull request. For example, if Terminal Files and Backups goes from 6 to 7 entries, change:
-
-```markdown
-[Terminal Files and Backups](categories/terminal-files-backups.md) (6)
-```
-
-to:
-
-```markdown
-[Terminal Files and Backups](categories/terminal-files-backups.md) (7)
-```
-
-The catalog currently has 143 entries across 18 pages. The line `143 entries across 18 categories.` in the README Footnotes and the line `All 143 entries were checked in **December 2026**.` in [docs/about.md](docs/about.md) must match the real total. Change both in the same pull request. Never edit a count without adding the entry, and never add the entry without editing the counts.
+You do not edit counts by hand. `python3 tools/build_catalog.py` recalculates the category counts, the total in the README Footnotes, the total in [docs/about.md](docs/about.md) and the Highlights list (the ten most-starred entries) from `data/catalog.json`. Never edit the generated parts of the README, `categories/` or `docs/about.md` directly: the next build would overwrite them, and the lint check fails when they differ from the data file.
 
 ## Required data
 
@@ -251,8 +238,11 @@ The repository includes a small checker that validates the shape and consistency
 From the repository root, run:
 
 ```bash
+python3 tools/build_catalog.py --check
 python3 tools/check_catalog.py .
 ```
+
+The first command fails when a generated page does not match `data/catalog.json`; run `python3 tools/build_catalog.py` without `--check` to fix it. To refresh stars and last-activity months from the public APIs, run `python3 tools/refresh_data.py`; a monthly workflow does this and opens a pull request.
 
 The checker reads every page in `categories/` and the README, then reports one line per page with its entry count, followed by `PASS` or `FAIL`.
 
@@ -283,8 +273,8 @@ If it ends with `FAIL`, each problem is printed on its own line as `file:line: m
 - `description 27 words` — shorten the sentence.
 - `bullet 'X' 14 words` — shorten the reason.
 - `duplicate 'X'` — the project is already listed, possibly under another name.
-- `README: ... says 7, page has 6` — update the count in the README Footnotes.
-- `README: says 143 entries, catalog has 144` — update the total line in the README Footnotes and in `docs/about.md`.
+- `README: ... says 7, page has 6` — run `python3 tools/build_catalog.py` to regenerate the counts.
+- `README: says 143 entries, catalog has 144` — run `python3 tools/build_catalog.py` to regenerate the totals.
 - `README: missing entry for 'X'` — add the matching entry to the README category section.
 - `README: entry 'X' has no category row` — add the matching row to the category page, or remove the stale entry.
 

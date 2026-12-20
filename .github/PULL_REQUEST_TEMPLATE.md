@@ -14,10 +14,9 @@
 - [ ] I confirmed the last activity from the latest release or commit.
 - [ ] The download link works and offers the app.
 - [ ] The platforms and interface are confirmed, not assumed.
-- [ ] I added the row to the category page in alphabetical order (10 cells).
-- [ ] I added the matching entry to the README section in alphabetical order.
-- [ ] I updated the category count and the total in the README Footnotes and `docs/about.md`.
-- [ ] The table description is 25 words or fewer and the `Why choose it` reason is 12 words or fewer.
+- [ ] I edited `data/catalog.json` (not the generated pages) and ran `python3 tools/build_catalog.py`.
+- [ ] The entry has its stars count and, if useful, a `why` reason (12 words or fewer) and a note.
+- [ ] The description is 25 words or fewer.
 - [ ] I ran `python3 tools/check_catalog.py .` and it passes.
 - [ ] I ran `npx awesome-lint` and there are no new errors.
 - [ ] This PR contains one entry or one focused change, not unrelated edits.

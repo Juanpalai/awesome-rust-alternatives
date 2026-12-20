@@ -31,6 +31,9 @@ jobs:
           github_token: ${{ secrets.GITHUB_TOKEN }}
         run: npx --yes awesome-lint
 
+      - name: Check that generated files match data/catalog.json
+        run: python3 tools/build_catalog.py --check
+
       - name: Validate the catalog against the README
         run: python3 tools/check_catalog.py .
 
