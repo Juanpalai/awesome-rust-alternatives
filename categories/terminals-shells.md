@@ -10,6 +10,7 @@ Terminal emulators, shells, prompts and multiplexers for a faster command line.
 | Nushell | bash / zsh | A shell that treats command output as structured tables you can filter, sort and export. | Windows · macOS · Linux | Terminal | MIT | 2026-12 | Beta | [Website](https://www.nushell.sh/) | [GitHub](https://github.com/nushell/nushell) |
 | Rio | Windows Terminal / iTerm2 | A GPU-accelerated terminal emulator with tabs, splits and a web-rendered interface for desktops and browsers. | Windows · macOS · Linux | Terminal | MIT | 2026-12 | Beta | [Website](https://rioterm.com/) | [GitHub](https://github.com/raphamorim/rio) |
 | Starship | Oh My Zsh / Powerlevel10k | A fast, customizable shell prompt that shows Git, language and runtime information in any shell. | Windows · macOS · Linux | Terminal | ISC | 2026-11 | Stable | [Website](https://starship.rs/) | [GitHub](https://github.com/starship/starship) |
+| Warp | Terminal on macOS / Windows Terminal | A modern terminal window with built-in AI assistance and smarter command editing. | Windows · macOS · Linux | GUI | AGPL-3.0-only | 2026-12 | Stable | [Download](https://www.warp.dev/download) | [GitHub](https://github.com/warpdotdev/warp) |
 | WezTerm | Windows Terminal / iTerm2 / tmux | A GPU terminal emulator and multiplexer with tabs, panes and Lua configuration on all major platforms. | Windows · macOS · Linux | Terminal | MIT | 2026-12 | Beta | [Website](https://wezterm.org/) | [GitHub](https://github.com/wezterm/wezterm) |
 | Zellij | tmux / Windows Terminal tabs | Splits the terminal into panes and tabs that keep running after you disconnect. | Windows · macOS · Linux | Terminal | MIT | 2026-12 | Beta | [Website](https://zellij.dev/) | [GitHub](https://github.com/zellij-org/zellij) |
 
@@ -21,6 +22,7 @@ Terminal emulators, shells, prompts and multiplexers for a faster command line.
 - **Nushell** — Structured tables instead of plain-text pipelines.
 - **Rio** — GPU rendering with tabs, splits and browser embedding.
 - **Starship** — One fast prompt that works across every shell.
+- **Warp** — Built-in AI coding agent, or bring your own.
 - **WezTerm** — Tabs, panes, multiplexing and Lua configuration in one terminal.
 - **Zellij** — Beginner-friendly shortcuts and built-in layouts.
 
@@ -32,6 +34,7 @@ Terminal emulators, shells, prompts and multiplexers for a faster command line.
 - Nushell is pre-1.0 and occasionally changes command syntax.
 - Atuin sync needs an Atuin account or a self-hosted server.
 - Zellij is pre-1.0, and its configuration can change between releases.
+- Warp is built around AI features. The UI framework crates are MIT-licensed (LICENSE-MIT); the rest is AGPL-3.0. The latest tagged stable release is from June 2026.
 
 Data checked: December 2026.
 

@@ -31,6 +31,7 @@ A curated list of open-source alternatives to everyday software, written in Rust
 - [Nushell](https://github.com/nushell/nushell) - A shell that treats command output as structured tables you can filter, sort and export. Alternative to bash and zsh.
 - [Rio](https://github.com/raphamorim/rio) - A GPU-accelerated terminal emulator with tabs, splits and a web-rendered interface for desktops and browsers. Alternative to Windows Terminal and iTerm2.
 - [Starship](https://github.com/starship/starship) - A fast, customizable shell prompt that shows Git, language and runtime information in any shell. Alternative to Oh My Zsh and Powerlevel10k.
+- [Warp](https://github.com/warpdotdev/warp) - A modern terminal window with built-in AI assistance and smarter command editing. Alternative to Terminal on macOS and Windows Terminal.
 - [WezTerm](https://github.com/wezterm/wezterm) - A GPU terminal emulator and multiplexer with tabs, panes and Lua configuration on all major platforms. Alternative to Windows Terminal, iTerm2 and tmux.
 - [Zellij](https://github.com/zellij-org/zellij) - Splits the terminal into panes and tabs that keep running after you disconnect. Alternative to tmux and Windows Terminal tabs.
 
@@ -38,6 +39,7 @@ A curated list of open-source alternatives to everyday software, written in Rust
 
 - [Helix](https://github.com/helix-editor/helix) - A modal terminal code editor with multiple selections, built-in language servers and sensible defaults. Alternative to Vim and Neovim.
 - [Lapce](https://github.com/lapce/lapce) - A fast desktop code editor with remote development, plugins and Vim-style keybindings. Alternative to VS Code.
+- [Neovide](https://github.com/neovide/neovide) - A graphical window for the Neovim text editor that behaves like the terminal version, with added visual touches. Alternative to Neovim in a terminal and VS Code.
 - [Zed](https://github.com/zed-industries/zed) - A fast collaborative code editor with AI assistance, multiplayer editing and built-in terminals. Alternative to VS Code.
 
 ## Terminal Files and Backups
@@ -83,10 +85,13 @@ A curated list of open-source alternatives to everyday software, written in Rust
 
 - [Gelly](https://github.com/Fingel/gelly) - Plays music from your Jellyfin or Navidrome home server, with offline mode, lyrics and smart playlists. Alternative to Spotify and Plex.
 - [Kopuz](https://github.com/Kopuz-org/kopuz) - Plays your own music collection and streams from Spotify, YouTube Music, SoundCloud or a home media server in one library. Alternative to Spotify and iTunes.
+- [LastWave Desktop](https://github.com/Clash-Projects/LastWave-Desktop) - An unofficial desktop app for YouTube Music with synced lyrics, playlists and a music library. Alternative to YouTube Music.
+- [limusic](https://github.com/SimoHypers/limusic) - An unofficial desktop app for YouTube Music with playlists, lyrics and listening statistics kept on your device. Alternative to YouTube Music.
 - [Psst](https://github.com/jpochyla/psst) - A fast native Spotify player with playlists, search and playback through librespot, without Electron or a web view. Alternative to Spotify.
 - [Rune](https://github.com/Losses/rune) - A music player for your own collection with automatic recommendations, smart playlists and a classic media-player look. Alternative to iTunes and Windows Media Player.
 - [Sonora](https://github.com/sonorahq/sonora) - Plays music from Spotify, Apple Music, Tidal, Deezer and YouTube plus local files and home servers in one native window. Alternative to Spotify, Apple Music and Deezer.
 - [Spotifast](https://github.com/crmne/spotifast) - A lightweight native Spotify client with library, search, queue, visualizers and Spotify Connect playback, without an embedded browser. Alternative to Spotify.
+- [spotify-player](https://github.com/aome510/spotify-player) - A music player for Spotify that runs inside a terminal window, with playlists, search and streaming. Alternative to Spotify.
 - [ytm-rs](https://github.com/grapedjuice/ytm-rs) - A native YouTube Music desktop player with synced karaoke lyrics, downloads, an equalizer and themes, without a browser engine. Alternative to YouTube Music and Pear Desktop.
 
 ## Video, TV and Media Centers
@@ -123,6 +128,7 @@ A curated list of open-source alternatives to everyday software, written in Rust
 - [OpenPencil](https://github.com/ZSeven-W/openpencil) - An AI-assisted vector design tool for UI screens and illustrations, with Figma import and code export. Alternative to Figma and Pencil.
 - [PaintFE](https://github.com/kylejckson/PaintFE) - A lightweight paint and photo editor with layers, brushes, filters and animation, shipped as a portable app. Alternative to Paint.NET and Adobe Photoshop.
 - [PhotoCraft](https://github.com/storytold/photocraft) - A native photo editor with layers, masks, adjustment layers, type, vectors and Photoshop PSD files, written entirely in Rust. Alternative to Adobe Photoshop.
+- [RapidRAW](https://github.com/CyberTimon/RapidRAW) - A photo editor for RAW camera files that keeps your original files untouched and includes a searchable photo library. Alternative to Adobe Lightroom.
 - [VectorCraft](https://github.com/storytold/vectorcraft) - A vector illustration app for drawing logos, icons and artwork with paths, shapes, gradients and SVG files. Alternative to Adobe Illustrator.
 
 ## Office and Documents
@@ -155,10 +161,12 @@ A curated list of open-source alternatives to everyday software, written in Rust
 
 - [Collie](https://github.com/collie-reader/collie) - A small RSS reader that collects news feeds in a clean desktop window without an account. Alternative to Feedly.
 - [Donut Browser](https://github.com/donutbrowser/donutbrowser) - A browser that keeps each online account in its own isolated profile, so websites see each profile as a different device. Alternative to Chrome profile managers.
+- [Monolith](https://github.com/Y2Z/monolith) - Saves a complete web page, with its images and styles, into a single file you can open offline. Alternative to SingleFile and the browser Save As feature.
 - [NewsFlash](https://gitlab.com/news-flash/news_flash_gtk) - A desktop news reader that brings your RSS subscriptions from Feedly, FreshRSS and similar services into one window. Alternative to Feedly and Inoreader.
 - [Papr](https://github.com/l0ng-ai/papr) - A fast, offline RSS reader that keeps feeds, tags and saved articles on your own computer. Alternative to Feedly and Reeder.
 - [Prism](https://github.com/FortoGraphy/prism-download-manager) - A download manager that splits large files into many connections and resumes them after a crash. Alternative to Internet Download Manager.
 - [Risuko](https://github.com/YueMiyuki/Risuko) - A download manager for web files, torrents and magnet links with a simple desktop interface. Alternative to Internet Download Manager and qBittorrent.
+- [rqbit](https://github.com/ikatson/rqbit) - A torrent downloader that you manage from a web page or a desktop window. Alternative to qBittorrent and Transmission.
 - [SwiftDL](https://github.com/harshsinghsv/swiftdl) - A lightweight download manager that speeds up large files with parallel connections and resumes interrupted downloads. Alternative to Internet Download Manager.
 - [WyrmRSS](https://github.com/wyrmrss/WyrmRSS) - A self-hosted news reader with desktop and web apps for following blogs, news sites and YouTube channels. Alternative to Feedly and Inoreader.
 
@@ -169,6 +177,8 @@ A curated list of open-source alternatives to everyday software, written in Rust
 - [Fractal](https://gitlab.gnome.org/World/fractal) - A desktop chat app for the Matrix network with rooms, direct messages and file sharing. Alternative to WhatsApp and Telegram.
 - [Halloy](https://github.com/squidowl/halloy) - A desktop IRC chat client for joining public channels and talking with communities in real time. Alternative to Discord.
 - [RusTone](https://github.com/itsyourap/RusTone) - A desktop phone app for making voice and video calls through a home or office phone service. Alternative to Skype.
+- [rusty-teams](https://github.com/danieldaeschle/rusty-teams) - An unofficial desktop app for Microsoft Teams that signs in with your work account and offers chats, teams and meetings. Alternative to Microsoft Teams.
+- [Serein](https://github.com/ViceVerse-cz/Serein) - An unofficial desktop app for Discord with servers, threads, voice calls and screen sharing. Alternative to Discord.
 - [ZapFast](https://github.com/crmne/zapfast) - A native WhatsApp desktop client that links to your phone and keeps chats, media and history on your computer. Alternative to WhatsApp Desktop.
 
 ## Games and Emulators
@@ -226,14 +236,14 @@ Contributions are welcome. Read the [contribution guidelines](contributing.md) b
 
 ## Footnotes
 
-143 entries across 18 categories. Data checked: December 2026.
+153 entries across 18 categories. Data checked: December 2026.
 
 [About this catalog](docs/about.md) explains why Rust, how to read the detailed entries, and highlights.
 
 Detailed entries by area:
 
-Core tools: [Terminals and Shells](categories/terminals-shells.md) (8), [Code Editors](categories/code-editors.md) (3), [Terminal Files and Backups](categories/terminal-files-backups.md) (6), [Power Users](categories/power-users.md) (17), [Files and Storage](categories/files-storage.md) (7), [Music Players](categories/music-players.md) (7).
+Core tools: [Terminals and Shells](categories/terminals-shells.md) (9), [Code Editors](categories/code-editors.md) (4), [Terminal Files and Backups](categories/terminal-files-backups.md) (6), [Power Users](categories/power-users.md) (17), [Files and Storage](categories/files-storage.md) (7), [Music Players](categories/music-players.md) (10).
 
-Media and documents: [Video, TV and Media Centers](categories/video-tv.md) (6), [Video and Audio](categories/video-audio.md) (10), [Image Editing and Design](categories/image-editing-design.md) (11), [Office and Documents](categories/office-documents.md) (8), [Mail and Meetings](categories/mail-meetings.md) (5), [Notes and Reading](categories/notes-reading.md) (4).
+Media and documents: [Video, TV and Media Centers](categories/video-tv.md) (6), [Video and Audio](categories/video-audio.md) (10), [Image Editing and Design](categories/image-editing-design.md) (12), [Office and Documents](categories/office-documents.md) (8), [Mail and Meetings](categories/mail-meetings.md) (5), [Notes and Reading](categories/notes-reading.md) (4).
 
-Web, games and system: [Web Tools](categories/web-tools.md) (8), [Messaging and Communication](categories/messaging-communication.md) (6), [Games and Emulators](categories/games-emulators.md) (9), [Security and Privacy](categories/security-privacy.md) (7), [Desktop and Customization](categories/desktop-customization.md) (12), [Everyday Utilities](categories/everyday-utilities.md) (9).
+Web, games and system: [Web Tools](categories/web-tools.md) (10), [Messaging and Communication](categories/messaging-communication.md) (8), [Games and Emulators](categories/games-emulators.md) (9), [Security and Privacy](categories/security-privacy.md) (7), [Desktop and Customization](categories/desktop-customization.md) (12), [Everyday Utilities](categories/everyday-utilities.md) (9).

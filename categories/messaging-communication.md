@@ -9,6 +9,8 @@ Chat, calls, and direct file transfer. This is a short list: few mature Rust cha
 | Fractal | WhatsApp / Telegram | A desktop chat app for the Matrix network with rooms, direct messages and file sharing. | Linux | GUI | GPL-3.0-or-later | 2026-12 | Stable | [Download](https://flathub.org/apps/org.gnome.Fractal) | [GitLab](https://gitlab.gnome.org/World/fractal) |
 | Halloy | Discord | A desktop IRC chat client for joining public channels and talking with communities in real time. | Windows · macOS · Linux | GUI | GPL-3.0-or-later | 2026-12 | Stable | [Download](https://halloy.chat/installation.html) | [GitHub](https://github.com/squidowl/halloy) |
 | RusTone | Skype | A desktop phone app for making voice and video calls through a home or office phone service. | Windows · macOS · Linux | GUI | GPL-3.0-only | 2026-11 | Experimental | [Download](https://github.com/itsyourap/RusTone/releases/latest) | [GitHub](https://github.com/itsyourap/RusTone) |
+| rusty-teams | Microsoft Teams | An unofficial desktop app for Microsoft Teams that signs in with your work account and offers chats, teams and meetings. | Windows · macOS · Linux | GUI | MIT | 2026-12 | Beta | [Website](https://rusty-teams.app/) | [GitHub](https://github.com/danieldaeschle/rusty-teams) |
+| Serein | Discord | An unofficial desktop app for Discord with servers, threads, voice calls and screen sharing. | Windows · macOS · Linux | GUI | MIT OR Apache-2.0 | 2026-12 | Experimental | [Download](https://github.com/ViceVerse-cz/Serein/releases) | [GitHub](https://github.com/ViceVerse-cz/Serein) |
 | ZapFast | WhatsApp Desktop | A native WhatsApp desktop client that links to your phone and keeps chats, media and history on your computer. | Windows · macOS · Linux | GUI | MIT | 2026-12 | Beta | [Download](https://zapfast.rocks/download/) | [GitHub](https://github.com/crmne/zapfast) |
 
 ### Why choose it
@@ -18,6 +20,8 @@ Chat, calls, and direct file transfer. This is a short list: few mature Rust cha
 - **Fractal** — Native Matrix client with encryption support.
 - **Halloy** — Fast native client with modern IRC features.
 - **RusTone** — Native SIP calling with contacts and presence.
+- **rusty-teams** — Native app; no app registration needed for work accounts.
+- **Serein** — Native app instead of Electron, with published benchmarks.
 - **ZapFast** — Native egui client with no Electron or WebView.
 
 ### Notes
@@ -27,6 +31,8 @@ Chat, calls, and direct file transfer. This is a short list: few mature Rust cha
 - RusTone is very new, with a small user base, and needs a SIP phone account.
 - Halloy connects to IRC, a public chat network, not a private messenger.
 - ZapFast is also unofficial: it links as a WhatsApp companion device and may fall outside WhatsApp's terms.
+- Unofficial client that uses the same web APIs as Teams, which can change. Linux needs Wayland and a browser installed; calls and meetings are unstable; macOS is Apple Silicon only and not notarized, so macOS asks you to allow the first launch.
+- Unofficial Discord client with nightly builds only. Its README warns that using it may break Discord's rules and risk account termination. Linux screen sharing is unverified, and live Discord and audio testing is incomplete.
 
 Data checked: December 2026.
 
