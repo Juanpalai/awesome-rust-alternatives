@@ -11,6 +11,7 @@ CLI text, data, Git, network and keyboard utilities that replace familiar comman
 | dust | du | Shows which folders use the most disk space as an easy-to-read tree. | Windows · macOS · Linux | Terminal | Apache-2.0 | 2026-11 | Stable | [Download](https://github.com/bootandy/dust/releases) | [GitHub](https://github.com/bootandy/dust) |
 | eza | ls | Lists files with colors, icons, Git status and readable sizes. | Windows · macOS · Linux | Terminal | EUPL-1.2 | 2026-07 | Stable | [Website](https://eza.rocks/) | [GitHub](https://github.com/eza-community/eza) |
 | fd | find | Finds files and folders by name using simple patterns and sensible defaults. | Windows · macOS · Linux | Terminal | MIT OR Apache-2.0 | 2026-12 | Stable | [Download](https://github.com/sharkdp/fd/releases) | [GitHub](https://github.com/sharkdp/fd) |
+| Gelato | Scoop | Installs, updates and removes Windows apps using the same commands and app collections as Scoop. | Windows | Terminal | MIT | 2026-12 | Beta | [Download](https://github.com/usegelato/gelato/releases) | [GitHub](https://github.com/usegelato/gelato) |
 | GitUI | GitHub Desktop / Sourcetree | A keyboard-driven terminal client for browsing Git history, staging changes and committing. | Windows · macOS · Linux | Terminal | MIT | 2026-10 | Beta | [Download](https://github.com/gitui-org/gitui/releases) | [GitHub](https://github.com/gitui-org/gitui) |
 | gping | ping | Ping hosts and draw live latency graphs in the terminal. | Windows · macOS · Linux | Terminal | MIT | 2026-12 | Stable | [Download](https://github.com/orf/gping/releases) | [GitHub](https://github.com/orf/gping) |
 | Kanata | Karabiner-Elements / AutoHotkey | Remaps keys and builds layered keyboard layouts with home-row mods, macros, tap-hold and mouse actions. | Windows · macOS · Linux | Terminal | LGPL-3.0-only | 2026-11 | Stable | [Download](https://github.com/jtroo/kanata/releases/latest) | [GitHub](https://github.com/jtroo/kanata) |
@@ -31,6 +32,7 @@ CLI text, data, Git, network and keyboard utilities that replace familiar comman
 - **dust** — Instant visual tree of the biggest folders.
 - **eza** — Icons, Git status and colors for ls.
 - **fd** — Simple syntax and smart defaults beat find.
+- **Gelato** — Keeps your existing Scoop apps without reinstalling them.
 - **GitUI** — Fast keyboard Git workflow without leaving the terminal.
 - **gping** — Live latency graphs instead of scrolling ping text.
 - **Kanata** — Powerful layers and home-row mods on all three platforms.
