@@ -14,6 +14,7 @@ Viewers, editors, and design tools for photos and graphics.
 | OpenPencil | Figma / Pencil | An AI-assisted vector design tool for UI screens and illustrations, with Figma import and code export. | Windows · macOS · Linux · Web | GUI | MIT | 2026-11 | Beta | [Website](https://op.zseven.tech/) | [GitHub](https://github.com/ZSeven-W/openpencil) |
 | PaintFE | Paint.NET / Adobe Photoshop | A lightweight paint and photo editor with layers, brushes, filters and animation, shipped as a portable app. | Windows · macOS · Linux | GUI | MIT | 2026-12 | Stable | [Website](https://www.paintfe.com) | [GitHub](https://github.com/kylejckson/PaintFE) |
 | PhotoCraft | Adobe Photoshop | A native photo editor with layers, masks, adjustment layers, type, vectors and Photoshop PSD files, written entirely in Rust. | Windows · macOS · Linux · Web | GUI | MIT OR Apache-2.0 | 2026-12 | Experimental | [Website](https://getartcraft.com/apps/photocraft) | [GitHub](https://github.com/storytold/photocraft) |
+| RapidRAW | Adobe Lightroom | A photo editor for RAW camera files that keeps your original files untouched and includes a searchable photo library. | Windows · macOS · Linux · Mobile | GUI | AGPL-3.0-only | 2026-12 | Stable | [Website](https://getrapidraw.com) | [GitHub](https://github.com/CyberTimon/RapidRAW) |
 | VectorCraft | Adobe Illustrator | A vector illustration app for drawing logos, icons and artwork with paths, shapes, gradients and SVG files. | Windows · macOS · Linux · Web | GUI | MIT OR Apache-2.0 | 2026-12 | Experimental | [Website](https://getartcraft.com/apps/vectorcraft) | [GitHub](https://github.com/storytold/vectorcraft) |
 
 ### Why choose it
@@ -28,6 +29,7 @@ Viewers, editors, and design tools for photos and graphics.
 - **OpenPencil** — Figma-style vector design with code export and a native binary.
 - **PaintFE** — Portable single executable with no install needed.
 - **PhotoCraft** — Real layered PSD files and familiar Photoshop-style tools.
+- **RapidRAW** — Non-destructive RAW editing with a built-in photo library.
 - **VectorCraft** — Native vector drawing that also runs in the browser.
 
 ### Notes
@@ -36,6 +38,7 @@ Viewers, editors, and design tools for photos and graphics.
 - Lap and Fotema keep photo libraries on your own computer; neither syncs to a cloud account.
 - PhotoCraft, LightCraft, VectorCraft and DesignCraft are ArtCraft alpha releases; DesignCraft is pre-alpha, so expect missing features and rough edges.
 - OpenPencil is a 0.8.x AI-first release; its Figma import runs through the CLI and file fidelity is not documented.
+- RapidRAW is a Tauri app (Rust plus TypeScript). The mobile version is for Android.
 
 Data checked: December 2026.
 

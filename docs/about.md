@@ -2,7 +2,7 @@
 
 This catalog is for anyone who wants to try something different from the big-name apps: a media player, a photo editor, a file manager, a chat app, or a small tool that makes the computer nicer to use. Every entry is a real, working project with a public repository, an open-source license, and a download page you can visit. "Alternative" here means you can use it for the same everyday job, not that it is a perfect copy.
 
-All 143 entries were checked in **December 2026**.
+All 153 entries were checked in **December 2026**.
 
 ## Why Rust
 
@@ -44,11 +44,11 @@ The ten most-starred projects in this catalog, checked in December 2026.
 - **[PhotoCraft](https://github.com/storytold/photocraft)** — A native photo editor with layers, masks and real Photoshop PSD files. *(Image editing and design)*
 - **[ripgrep](https://github.com/BurntSushi/ripgrep)** — Searches inside files and folders very fast while skipping ignored and binary files. *(Power users)*
 - **[Alacritty](https://github.com/alacritty/alacritty)** — A fast GPU-accelerated terminal with no tabs or splits, configured by a text file. *(Terminals and shells)*
+- **[Warp](https://github.com/warpdotdev/warp)** — A modern terminal window with built-in AI assistance and smarter command editing. *(Terminals and shells)*
 - **[bat](https://github.com/sharkdp/bat)** — Shows file contents with syntax highlighting, line numbers and Git change markers. *(Power users)*
 - **[Starship](https://github.com/starship/starship)** — A fast, customizable prompt that shows Git, language and runtime information in any shell. *(Terminals and shells)*
 - **[Helix](https://github.com/helix-editor/helix)** — A modal terminal editor with multiple selections and built-in language servers. *(Code editors)*
 - **[fd](https://github.com/sharkdp/fd)** — Finds files and folders by name using simple patterns and sensible defaults. *(Power users)*
-- **[Yazi](https://github.com/sxyazi/yazi)** — A fast terminal file manager with previews, tabs and asynchronous operations. *(Terminal files and backups)*
 
 ## Inclusion criteria
 
