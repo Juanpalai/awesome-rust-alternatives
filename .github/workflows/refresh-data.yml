@@ -1,0 +1,50 @@
+name: Refresh catalog data
+
+on:
+  schedule:
+    # The first day of every month at 05:00 UTC.
+    - cron: "0 5 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  refresh:
+    name: Refresh stars and last activity
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+
+      - name: Refresh stars and last-activity months
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 tools/refresh_data.py
+
+      - name: Regenerate the pages and validate
+        run: |
+          python3 tools/build_catalog.py
+          python3 tools/check_catalog.py .
+
+      - name: Open a pull request when something changed
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if git diff --quiet; then
+            echo "No data changes."
+            exit 0
+          fi
+          month=$(date -u +%Y-%m)
+          branch="chore/refresh-data-${month}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$branch"
+          git add data categories README.md docs
+          git commit -m "chore: refresh stars and last activity (${month})"
+          git push --force-with-lease origin "$branch"
+          gh pr create --base main --head "$branch" \
+            --title "chore: refresh stars and last activity (${month})" \
+            --body "Automated refresh of stars and last-activity months by tools/refresh_data.py. Descriptions, licenses, platforms and maturity are not touched. Review the Highlights list in docs/about.md." \
+            || echo "A pull request for ${branch} may already exist."
