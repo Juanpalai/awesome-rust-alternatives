@@ -3702,6 +3702,29 @@
    "alternative_to": "Spotify",
    "note": "Unofficial client built on librespot; runs in a terminal window and needs a Spotify Premium account.",
    "stars": 7356
+  },
+  {
+   "name": "Zenith Player",
+   "category": "music-players.md",
+   "replaces": "YouTube Music",
+   "description": "An unofficial desktop app for YouTube Music with synced lyrics, karaoke, an equalizer and downloads. Works without an account.",
+   "platforms": [
+    "Windows",
+    "macOS",
+    "Linux"
+   ],
+   "interface": "GUI",
+   "license": "AGPL-3.0-only",
+   "last_activity": "2026-12",
+   "maturity": "Stable",
+   "download_label": "Website",
+   "download_url": "https://zenithplayer.me/",
+   "repo_label": "GitHub",
+   "repo_url": "https://github.com/tonieninja/zenith-player",
+   "why": "YouTube Music, local files and home servers in one library.",
+   "alternative_to": "YouTube Music",
+   "note": "Unofficial client; changes on YouTube's side can affect playback. The builds are not code signed, so Windows and macOS show a warning on the first start.",
+   "stars": 58
   }
  ],
  "meta": {
