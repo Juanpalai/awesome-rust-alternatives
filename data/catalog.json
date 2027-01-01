@@ -232,7 +232,7 @@
    "alternative_to": "Windows Terminal and iTerm2",
    "note": "Alacritty has no tabs or splits; pair it with a multiplexer for panes.",
    "highlight": "A fast GPU-accelerated terminal with no tabs or splits, configured by a text file.",
-   "stars": 66532
+   "stars": 66792
   },
   {
    "name": "Atuin",
@@ -246,7 +246,7 @@
    ],
    "interface": "Terminal",
    "license": "MIT",
-   "last_activity": "2026-12",
+   "last_activity": "2027-01",
    "maturity": "Stable",
    "download_label": "Website",
    "download_url": "https://atuin.sh/",
@@ -255,7 +255,7 @@
    "why": "Searchable, encrypted history synced across machines.",
    "alternative_to": "bash history and Ctrl+R",
    "note": "Atuin sync needs an Atuin account or a self-hosted server.",
-   "stars": 33039
+   "stars": 33166
   },
   {
    "name": "fish",
@@ -277,7 +277,7 @@
    "why": "Friendly defaults and autosuggestions out of the box.",
    "alternative_to": "bash and zsh",
    "note": "fish has no native Windows build; Windows users run it under WSL. Its bundled components carry other licenses (LGPL-2.0-or-later, MIT and PSF-2.0) in addition to GPL-2.0-only.",
-   "stars": 34685
+   "stars": 34764
   },
   {
    "name": "Nushell",
@@ -291,7 +291,7 @@
    ],
    "interface": "Terminal",
    "license": "MIT",
-   "last_activity": "2026-12",
+   "last_activity": "2027-01",
    "maturity": "Beta",
    "download_label": "Website",
    "download_url": "https://www.nushell.sh/",
@@ -300,7 +300,7 @@
    "why": "Structured tables instead of plain-text pipelines.",
    "alternative_to": "bash and zsh",
    "note": "Nushell is pre-1.0 and occasionally changes command syntax.",
-   "stars": 41328
+   "stars": 41516
   },
   {
    "name": "Rio",
@@ -323,7 +323,7 @@
    "why": "GPU rendering with tabs, splits and browser embedding.",
    "alternative_to": "Windows Terminal and iTerm2",
    "note": null,
-   "stars": 7832
+   "stars": 7881
   },
   {
    "name": "Starship",
@@ -337,7 +337,7 @@
    ],
    "interface": "Terminal",
    "license": "ISC",
-   "last_activity": "2026-11",
+   "last_activity": "2027-01",
    "maturity": "Stable",
    "download_label": "Website",
    "download_url": "https://starship.rs/",
@@ -347,7 +347,7 @@
    "alternative_to": "Oh My Zsh and Powerlevel10k",
    "note": null,
    "highlight": "A fast, customizable prompt that shows Git, language and runtime information in any shell.",
-   "stars": 61253
+   "stars": 61538
   },
   {
    "name": "WezTerm",
@@ -370,7 +370,7 @@
    "why": "Tabs, panes, multiplexing and Lua configuration in one terminal.",
    "alternative_to": "Windows Terminal, iTerm2 and tmux",
    "note": "WezTerm has no tagged release since 2024-02; nightly builds are current, and its Cargo manifests omit an SPDX field while `LICENSE.md` is plainly MIT.",
-   "stars": 29943
+   "stars": 30202
   },
   {
    "name": "Zellij",
@@ -393,7 +393,7 @@
    "why": "Beginner-friendly shortcuts and built-in layouts.",
    "alternative_to": "tmux and Windows Terminal tabs",
    "note": "Zellij is pre-1.0, and its configuration can change between releases.",
-   "stars": 36727
+   "stars": 36972
   },
   {
    "name": "Helix",
@@ -417,7 +417,7 @@
    "alternative_to": "Vim and Neovim",
    "note": "Helix has no tagged release since 2025-07; the main branch remains active.",
    "highlight": "A modal terminal editor with multiple selections and built-in language servers.",
-   "stars": 47327
+   "stars": 47534
   },
   {
    "name": "Lapce",
@@ -431,7 +431,7 @@
    ],
    "interface": "GUI",
    "license": "Apache-2.0",
-   "last_activity": "2026-11",
+   "last_activity": "2027-01",
    "maturity": "Beta",
    "download_label": "Website",
    "download_url": "https://lap.dev/lapce/",
@@ -440,7 +440,7 @@
    "why": "VS Code-style editing with remote development built in.",
    "alternative_to": "VS Code",
    "note": "Lapce is pre-1.0; plugins and remote development are still maturing.",
-   "stars": 39250
+   "stars": 39313
   },
   {
    "name": "Zed",
@@ -464,7 +464,7 @@
    "alternative_to": "VS Code",
    "note": "Zed collaboration features require a Zed account.",
    "highlight": "A fast collaborative code editor with AI assistance and multiplayer editing.",
-   "stars": 97265
+   "stars": 97996
   },
   {
    "name": "Broot",
@@ -478,7 +478,7 @@
    ],
    "interface": "Terminal",
    "license": "MIT",
-   "last_activity": "2026-11",
+   "last_activity": "2026-12",
    "maturity": "Stable",
    "download_label": "Website",
    "download_url": "https://dystroy.org/broot/",
@@ -487,7 +487,7 @@
    "why": "Type-to-find tree navigation with live previews.",
    "alternative_to": "tree and Finder",
    "note": null,
-   "stars": 13291
+   "stars": 13315
   },
   {
    "name": "Ouch",
@@ -501,7 +501,7 @@
    ],
    "interface": "Terminal",
    "license": "MIT",
-   "last_activity": "2026-09",
+   "last_activity": "2026-12",
    "maturity": "Beta",
    "download_label": "Download",
    "download_url": "https://github.com/ouch-org/ouch/releases",
@@ -510,7 +510,7 @@
    "why": "One tool for every archive format.",
    "alternative_to": "WinRAR and 7-Zip",
    "note": null,
-   "stars": 3934
+   "stars": 3964
   },
   {
    "name": "Rustic",
@@ -524,7 +524,7 @@
    ],
    "interface": "Terminal",
    "license": "Apache-2.0 OR MIT",
-   "last_activity": "2026-11",
+   "last_activity": "2026-12",
    "maturity": "Beta",
    "download_label": "Website",
    "download_url": "https://rustic.cli.rs/",
@@ -533,7 +533,7 @@
    "why": "Restic-compatible encrypted backups in a single binary.",
    "alternative_to": "restic and Duplicati",
    "note": "Rustic and Ouch are pre-1.0 and may change command syntax between releases.",
-   "stars": 3545
+   "stars": 3585
   },
   {
    "name": "termscp",
@@ -556,7 +556,7 @@
    "why": "Remote file browsing and transfers in one terminal.",
    "alternative_to": "FileZilla and WinSCP",
    "note": null,
-   "stars": 3195
+   "stars": 3206
   },
   {
    "name": "Xplr",
@@ -578,7 +578,7 @@
    "why": "Minimal, Lua-configurable terminal file browsing.",
    "alternative_to": "ranger",
    "note": "Xplr ships Linux and macOS builds only; there is no Windows release.",
-   "stars": 4869
+   "stars": 4879
   },
   {
    "name": "Yazi",
@@ -602,7 +602,7 @@
    "alternative_to": "ranger and Midnight Commander",
    "note": "Yazi image previews depend on terminal support.",
    "highlight": "A fast terminal file manager with previews, tabs and asynchronous operations.",
-   "stars": 44196
+   "stars": 44430
   },
   {
    "name": "bandwhich",
@@ -625,7 +625,7 @@
    "why": "Per-process bandwidth usage at a glance.",
    "alternative_to": "nettop and Resource Monitor",
    "note": "bandwhich has no tagged release since 2024-10; main-branch commits continue in 2026, so the latest fixes need a source build.",
-   "stars": 12179
+   "stars": 12198
   },
   {
    "name": "bat",
@@ -639,7 +639,7 @@
    ],
    "interface": "Terminal",
    "license": "MIT OR Apache-2.0",
-   "last_activity": "2026-12",
+   "last_activity": "2027-01",
    "maturity": "Stable",
    "download_label": "Download",
    "download_url": "https://github.com/sharkdp/bat/releases",
@@ -649,7 +649,7 @@
    "alternative_to": "cat",
    "note": null,
    "highlight": "Shows file contents with syntax highlighting, line numbers and Git change markers.",
-   "stars": 61882
+   "stars": 62058
   },
   {
    "name": "bottom",
@@ -672,7 +672,7 @@
    "why": "Graphical charts and mouse support in the terminal.",
    "alternative_to": "top and Task Manager",
    "note": null,
-   "stars": 14434
+   "stars": 14496
   },
   {
    "name": "delta",
@@ -695,7 +695,7 @@
    "why": "Side-by-side diffs with syntax highlighting.",
    "alternative_to": "diff",
    "note": null,
-   "stars": 33094
+   "stars": 33193
   },
   {
    "name": "dust",
@@ -709,7 +709,7 @@
    ],
    "interface": "Terminal",
    "license": "Apache-2.0",
-   "last_activity": "2026-11",
+   "last_activity": "2026-12",
    "maturity": "Stable",
    "download_label": "Download",
    "download_url": "https://github.com/bootandy/dust/releases",
@@ -718,7 +718,7 @@
    "why": "Instant visual tree of the biggest folders.",
    "alternative_to": "du",
    "note": null,
-   "stars": 12841
+   "stars": 12913
   },
   {
    "name": "eza",
@@ -741,7 +741,7 @@
    "why": "Icons, Git status and colors for ls.",
    "alternative_to": "ls",
    "note": "eza documents Windows support, but some features are Unix-only.",
-   "stars": 24319
+   "stars": 24533
   },
   {
    "name": "fd",
@@ -765,7 +765,7 @@
    "alternative_to": "find",
    "note": null,
    "highlight": "Finds files and folders by name using simple patterns and sensible defaults.",
-   "stars": 45456
+   "stars": 45711
   },
   {
    "name": "GitUI",
@@ -788,7 +788,7 @@
    "why": "Fast keyboard Git workflow without leaving the terminal.",
    "alternative_to": "GitHub Desktop and Sourcetree",
    "note": "Gitui is pre-1.0; some Git operations are not covered.",
-   "stars": 22739
+   "stars": 22776
   },
   {
    "name": "gping",
@@ -811,7 +811,7 @@
    "why": "Live latency graphs instead of scrolling ping text.",
    "alternative_to": "ping",
    "note": "gping's root `Cargo.toml` omits an SPDX field; the `gping/Cargo.toml` member and `LICENSE` are MIT.",
-   "stars": 12784
+   "stars": 12795
   },
   {
    "name": "Kanata",
@@ -825,7 +825,7 @@
    ],
    "interface": "Terminal",
    "license": "LGPL-3.0-only",
-   "last_activity": "2026-11",
+   "last_activity": "2026-12",
    "maturity": "Stable",
    "download_label": "Download",
    "download_url": "https://github.com/jtroo/kanata/releases/latest",
@@ -834,7 +834,7 @@
    "why": "Powerful layers and home-row mods on all three platforms.",
    "alternative_to": "Karabiner-Elements and AutoHotkey",
    "note": "Kanata has no official GUI: you configure a text file and run it from a terminal.",
-   "stars": 8225
+   "stars": 8274
   },
   {
    "name": "procs",
@@ -857,7 +857,7 @@
    "why": "Readable output with tree view and sorting.",
    "alternative_to": "ps and Task Manager",
    "note": null,
-   "stars": 6331
+   "stars": 6341
   },
   {
    "name": "ripgrep",
@@ -871,7 +871,7 @@
    ],
    "interface": "Terminal",
    "license": "Unlicense OR MIT",
-   "last_activity": "2026-11",
+   "last_activity": "2026-12",
    "maturity": "Stable",
    "download_label": "Download",
    "download_url": "https://github.com/BurntSushi/ripgrep/releases",
@@ -881,7 +881,7 @@
    "alternative_to": "grep",
    "note": null,
    "highlight": "Searches inside files and folders very fast while skipping ignored and binary files.",
-   "stars": 71153
+   "stars": 71498
   },
   {
    "name": "RustScan",
@@ -895,7 +895,7 @@
    ],
    "interface": "Terminal",
    "license": "GPL-3.0-only",
-   "last_activity": "2026-11",
+   "last_activity": "2027-01",
    "maturity": "Stable",
    "download_label": "Download",
    "download_url": "https://github.com/bee-san/RustScan/releases",
@@ -904,7 +904,7 @@
    "why": "Fast port discovery that hands results to Nmap.",
    "alternative_to": "Nmap",
    "note": "RustScan's latest release is 2.4.1 (2025-02); development continues on the master branch.",
-   "stars": 20979
+   "stars": 21059
   },
   {
    "name": "sd",
@@ -927,7 +927,7 @@
    "why": "Readable find-and-replace syntax instead of regex soup.",
    "alternative_to": "sed",
    "note": null,
-   "stars": 7539
+   "stars": 7565
   },
   {
    "name": "skim",
@@ -941,7 +941,7 @@
    ],
    "interface": "Terminal",
    "license": "MIT",
-   "last_activity": "2026-12",
+   "last_activity": "2027-01",
    "maturity": "Stable",
    "download_label": "Download",
    "download_url": "https://github.com/skim-rs/skim/releases",
@@ -950,7 +950,7 @@
    "why": "Fast fuzzy matching for files and shell history.",
    "alternative_to": "fzf",
    "note": null,
-   "stars": 7044
+   "stars": 7057
   },
   {
    "name": "xh",
@@ -964,7 +964,7 @@
    ],
    "interface": "Terminal",
    "license": "MIT",
-   "last_activity": "2026-11",
+   "last_activity": "2026-12",
    "maturity": "Stable",
    "download_label": "Download",
    "download_url": "https://github.com/ducaale/xh/releases",
@@ -973,7 +973,7 @@
    "why": "Friendlier syntax with colored, readable output.",
    "alternative_to": "curl",
    "note": null,
-   "stars": 8324
+   "stars": 8344
   },
   {
    "name": "zoxide",
@@ -996,7 +996,7 @@
    "why": "Learns your habits and jumps with a few letters.",
    "alternative_to": "cd",
    "note": null,
-   "stars": 41140
+   "stars": 41394
   },
   {
    "name": "Krokiet",
@@ -1010,7 +1010,7 @@
    ],
    "interface": "GUI",
    "license": "MIT",
-   "last_activity": "2026-11",
+   "last_activity": "2026-12",
    "maturity": "Stable",
    "download_label": "Download",
    "download_url": "https://github.com/qarmin/czkawka/releases",
@@ -1019,7 +1019,7 @@
    "why": "Finds duplicates, big files and similar photos.",
    "alternative_to": "Duplicate Cleaner",
    "note": "Krokiet is the newer Slint front end for Czkawka.",
-   "stars": 36380
+   "stars": 36974
   },
   {
    "name": "Ludusavi",
@@ -1033,7 +1033,7 @@
    ],
    "interface": "GUI",
    "license": "MIT",
-   "last_activity": "2026-11",
+   "last_activity": "2026-12",
    "maturity": "Beta",
    "download_label": "Download",
    "download_url": "https://github.com/mtkennerly/ludusavi/releases",
@@ -1042,7 +1042,7 @@
    "why": "Backs up saves for Steam, GOG and Epic games.",
    "alternative_to": "GameSave Manager",
    "note": null,
-   "stars": 6747
+   "stars": 6858
   },
   {
    "name": "Pika Backup",
@@ -1054,7 +1054,7 @@
    ],
    "interface": "GUI",
    "license": "GPL-3.0-only",
-   "last_activity": "2026-11",
+   "last_activity": "2026-12",
    "maturity": "Beta",
    "download_label": "Download",
    "download_url": "https://apps.gnome.org/PikaBackup/",
@@ -1076,7 +1076,7 @@
    ],
    "interface": "GUI",
    "license": "MIT",
-   "last_activity": "2026-12",
+   "last_activity": "2027-01",
    "maturity": "Beta",
    "download_label": "Website",
    "download_url": "https://rustyfiles.com",
@@ -1085,7 +1085,7 @@
    "why": "Opens huge folders without freezing.",
    "alternative_to": "Windows Explorer and Finder",
    "note": "RustyFiles labels its macOS build as beta.",
-   "stars": 15857
+   "stars": 28670
   },
   {
    "name": "Spacedrive",
@@ -1099,7 +1099,7 @@
    ],
    "interface": "GUI",
    "license": "Apache-2.0",
-   "last_activity": "2026-12",
+   "last_activity": "2027-01",
    "maturity": "Beta",
    "download_label": "Website",
    "download_url": "https://spacedrive.com",
@@ -1108,7 +1108,7 @@
    "why": "One window for local and cloud files.",
    "alternative_to": "Windows Explorer and Finder",
    "note": "Spacedrive's cloud features need linked accounts.",
-   "stars": 39878
+   "stars": 40014
   },
   {
    "name": "SquirrelDisk",
@@ -1122,7 +1122,7 @@
    ],
    "interface": "GUI",
    "license": "AGPL-3.0-only",
-   "last_activity": "2026-10",
+   "last_activity": "2026-12",
    "maturity": "Stable",
    "download_label": "Website",
    "download_url": "https://www.squirreldisk.com",
@@ -1131,7 +1131,7 @@
    "why": "Visual treemap of disk usage.",
    "alternative_to": "WinDirStat",
    "note": null,
-   "stars": 2634
+   "stars": 2904
   },
   {
    "name": "Strata",
@@ -1143,7 +1143,7 @@
    ],
    "interface": "GUI",
    "license": "MIT",
-   "last_activity": "2026-11",
+   "last_activity": "2027-01",
    "maturity": "Beta",
    "download_label": "Website",
    "download_url": "https://stratafiles.io/",
@@ -1152,7 +1152,7 @@
    "why": "Keyboard-first browsing with Miller columns.",
    "alternative_to": "Files and Dolphin",
    "note": null,
-   "stars": 1901
+   "stars": 1959
   },
   {
    "name": "Gelly",
@@ -1173,7 +1173,7 @@
    "why": "Offline listening and smart playlists for home servers.",
    "alternative_to": "Spotify and Plex",
    "note": null,
-   "stars": 524
+   "stars": 532
   },
   {
    "name": "Kopuz",
@@ -1197,7 +1197,7 @@
    "why": "One library for local files and several streaming services.",
    "alternative_to": "Spotify and iTunes",
    "note": "Kopuz's Spotify playback needs Spotify Premium and a one-time setup.",
-   "stars": 2061
+   "stars": 2101
   },
   {
    "name": "Psst",
@@ -1220,7 +1220,7 @@
    "why": "Tiny native player with no Electron or web view.",
    "alternative_to": "Spotify",
    "note": "Psst has had no tagged release since June 2025, though commits continue to December 2026; Spotify Premium is required.",
-   "stars": 9529
+   "stars": 9531
   },
   {
    "name": "Rune",
@@ -1235,7 +1235,7 @@
    ],
    "interface": "GUI",
    "license": "MPL-2.0",
-   "last_activity": "2026-12",
+   "last_activity": "2027-01",
    "maturity": "Stable",
    "download_label": "Website",
    "download_url": "https://rune.not.ci",
@@ -1244,7 +1244,7 @@
    "why": "Recommendations and smart playlists without ads or tracking.",
    "alternative_to": "iTunes and Windows Media Player",
    "note": "Rune lists iOS support, but its release downloads do not include an iOS build.",
-   "stars": 1038
+   "stars": 1043
   },
   {
    "name": "Sonora",
@@ -1267,7 +1267,7 @@
    "why": "Several streaming services and local files in one window.",
    "alternative_to": "Spotify, Apple Music and Deezer",
    "note": "Sonora is an unofficial client; each service needs its own account and subscription, and there is no mobile build.",
-   "stars": 3961
+   "stars": 4418
   },
   {
    "name": "Spotifast",
@@ -1290,7 +1290,7 @@
    "why": "Native Spotify client with Connect and no browser engine.",
    "alternative_to": "Spotify",
    "note": "Spotifast is an unofficial client, and playback needs Spotify Premium.",
-   "stars": 12297
+   "stars": 13064
   },
   {
    "name": "ytm-rs",
@@ -1313,7 +1313,7 @@
    "why": "Native playback at about 130 MB, without a browser engine.",
    "alternative_to": "YouTube Music and Pear Desktop",
    "note": "ytm-rs is an unofficial YouTube Music client; changes on YouTube's side can affect playback or sign-in, and some songs need a signed-in account or Premium.",
-   "stars": 5339
+   "stars": 7289
   },
   {
    "name": "Fred TV",
@@ -1328,7 +1328,7 @@
    ],
    "interface": "GUI",
    "license": "GPL-2.0-only",
-   "last_activity": "2026-04",
+   "last_activity": "2026-12",
    "maturity": "Stable",
    "download_label": "Download",
    "download_url": "https://flathub.org/apps/dev.fredol.open-tv",
@@ -1337,7 +1337,7 @@
    "why": "Records live channels and works with a TV remote.",
    "alternative_to": "IPTV Smarters and Smart TV apps",
    "note": "Fred TV needs mpv, ffmpeg, and yt-dlp installed outside its Flatpak and Windows builds.",
-   "stars": 4243
+   "stars": 4270
   },
   {
    "name": "Glide",
@@ -1350,7 +1350,7 @@
    ],
    "interface": "GUI",
    "license": "MIT",
-   "last_activity": "2026-11",
+   "last_activity": "2026-12",
    "maturity": "Beta",
    "download_label": "Download",
    "download_url": "https://flathub.org/apps/net.base_art.Glide",
@@ -1374,7 +1374,7 @@
    ],
    "interface": "GUI",
    "license": "MIT",
-   "last_activity": "2026-11",
+   "last_activity": "2026-12",
    "maturity": "Beta",
    "download_label": "Download",
    "download_url": "https://github.com/OpenCloudGaming/OpenNOW/releases/latest",
@@ -1383,7 +1383,7 @@
    "why": "GeForce NOW with a controller-friendly console layout.",
    "alternative_to": "NVIDIA GeForce NOW",
    "note": "OpenNOW is unofficial and needs a GeForce NOW account; its Qt desktop app is still marked as under development.",
-   "stars": 3723
+   "stars": 3744
   },
   {
    "name": "Soia",
@@ -1397,7 +1397,7 @@
    ],
    "interface": "GUI",
    "license": "GPL-3.0-only",
-   "last_activity": "2026-11",
+   "last_activity": "2026-12",
    "maturity": "Beta",
    "download_label": "Download",
    "download_url": "https://github.com/FengZeng/soia/releases",
@@ -1406,7 +1406,7 @@
    "why": "Dolby Vision and casting in an mpv-based player.",
    "alternative_to": "VLC and PotPlayer",
    "note": "Soia's Linux build runs only on Wayland.",
-   "stars": 223
+   "stars": 229
   },
   {
    "name": "Stream-Tube",
@@ -1428,7 +1428,7 @@
    "why": "Ad-free YouTube playback without a browser tab.",
    "alternative_to": "YouTube and FreeTube",
    "note": "Stream-Tube is a very new single-maintainer project from November 2026, with no macOS build. It is an unofficial client; YouTube-side changes can break playback or sign-in.",
-   "stars": 3018
+   "stars": 3358
   },
   {
    "name": "Tsukimi",
@@ -1440,7 +1440,7 @@
    ],
    "interface": "GUI",
    "license": "GPL-3.0-only",
-   "last_activity": "2026-12",
+   "last_activity": "2027-01",
    "maturity": "Stable",
    "download_label": "Download",
    "download_url": "https://flathub.org/apps/details/moe.tsuna.tsukimi",
@@ -1449,7 +1449,7 @@
    "why": "Native Jellyfin client with embedded mpv playback.",
    "alternative_to": "Netflix and Plex",
    "note": null,
-   "stars": 3111
+   "stars": 3127
   },
   {
    "name": "Altered Audio Editor",
@@ -1463,7 +1463,7 @@
    ],
    "interface": "GUI",
    "license": "GPL-3.0-or-later",
-   "last_activity": "2026-12",
+   "last_activity": "2027-01",
    "maturity": "Beta",
    "download_label": "Website",
    "download_url": "https://thegcrn.com/altered-editor/",
@@ -1472,7 +1472,7 @@
    "why": "Podcast-focused recording, voice cleanup and multitrack editing.",
    "alternative_to": "Audacity and Adobe Audition",
    "note": "Altered Audio Editor changes often; keep backups of important recordings.",
-   "stars": 48
+   "stars": 53
   },
   {
    "name": "Cap",
@@ -1486,7 +1486,7 @@
    ],
    "interface": "GUI",
    "license": "AGPL-3.0-only",
-   "last_activity": "2026-12",
+   "last_activity": "2027-01",
    "maturity": "Beta",
    "download_label": "Website",
    "download_url": "https://cap.so/download",
@@ -1495,7 +1495,7 @@
    "why": "Share links plus local editing for screen recordings.",
    "alternative_to": "Loom",
    "note": "Cap's desktop app is open source, but share links, teams and hosting are a paid cloud service; its licensing mixes MIT and AGPL. Its `Cargo.toml` uses the non-SPDX identifier `AGPL-3.0`, and the AGPL LICENSE text has no \"or later\" clause, so it is catalogued as AGPL-3.0-only.",
-   "stars": 26841
+   "stars": 27397
   },
   {
    "name": "Concat",
@@ -1519,7 +1519,7 @@
    "why": "CapCut-style editing with no watermark or account.",
    "alternative_to": "CapCut",
    "note": "Concat is a 0.2.x pre-1.0 release; expect missing CapCut features and rough edges.",
-   "stars": 28579
+   "stars": 31286
   },
   {
    "name": "EffectCraft",
@@ -1534,7 +1534,7 @@
    ],
    "interface": "GUI",
    "license": "MIT OR Apache-2.0",
-   "last_activity": "2026-12",
+   "last_activity": "2027-01",
    "maturity": "Experimental",
    "download_label": "Website",
    "download_url": "https://getartcraft.com/apps/effectcraft",
@@ -1543,7 +1543,7 @@
    "why": "After Effects-style compositing without a subscription.",
    "alternative_to": "Adobe After Effects",
    "note": "EffectCraft is an ArtCraft alpha release and does not support After Effects project files or plug-ins.",
-   "stars": 9984
+   "stars": 10347
   },
   {
    "name": "FilmCraft",
@@ -1558,7 +1558,7 @@
    ],
    "interface": "GUI",
    "license": "MIT OR Apache-2.0",
-   "last_activity": "2026-12",
+   "last_activity": "2027-01",
    "maturity": "Beta",
    "download_label": "Website",
    "download_url": "https://getartcraft.com/apps/filmcraft",
@@ -1567,7 +1567,7 @@
    "why": "Open-source editor with no subscription.",
    "alternative_to": "Adobe Premiere Pro and DaVinci Resolve",
    "note": "FilmCraft's browser version runs through WebAssembly.",
-   "stars": 20121
+   "stars": 20635
   },
   {
    "name": "fmx",
@@ -1590,7 +1590,7 @@
    "why": "One converter for video, audio, images and PDFs.",
    "alternative_to": "HandBrake and Format Factory",
    "note": null,
-   "stars": 170
+   "stars": 178
   },
   {
    "name": "Gyroflow",
@@ -1605,7 +1605,7 @@
    ],
    "interface": "GUI",
    "license": "GPL-3.0-only",
-   "last_activity": "2026-12",
+   "last_activity": "2027-01",
    "maturity": "Stable",
    "download_label": "Website",
    "download_url": "https://gyroflow.xyz/",
@@ -1614,7 +1614,7 @@
    "why": "Gyro-based stabilization for shaky action-camera footage.",
    "alternative_to": "Adobe Premiere Pro Warp Stabilizer and Mercalli",
    "note": "Gyroflow needs gyro metadata from supported cameras or external logs; it stabilizes clips rather than editing them.",
-   "stars": 9871
+   "stars": 9922
   },
   {
    "name": "Kooha",
@@ -1626,7 +1626,7 @@
    ],
    "interface": "GUI",
    "license": "GPL-3.0-or-later",
-   "last_activity": "2026-11",
+   "last_activity": "2026-12",
    "maturity": "Stable",
    "download_label": "Download",
    "download_url": "https://flathub.org/apps/io.github.seadve.Kooha",
@@ -1635,7 +1635,7 @@
    "why": "One-click recording without OBS setup.",
    "alternative_to": "OBS Studio and QuickTime screen recording",
    "note": null,
-   "stars": 3585
+   "stars": 3600
   },
   {
    "name": "ProWave",
@@ -1658,7 +1658,7 @@
    "why": "Free DAW with built-in synth and no account.",
    "alternative_to": "FL Studio and Logic Pro",
    "note": "ProWave, fmx, and Altered Audio Editor are pre-1.0 releases.",
-   "stars": 395
+   "stars": 414
   },
   {
    "name": "Venturi",
@@ -1680,7 +1680,7 @@
    "why": "Fast, focused editing with OpenTimelineIO import and export.",
    "alternative_to": "Adobe Premiere Pro and iMovie",
    "note": null,
-   "stars": 379
+   "stars": 393
   },
   {
    "name": "DesignCraft",
@@ -1695,7 +1695,7 @@
    ],
    "interface": "GUI",
    "license": "MIT OR Apache-2.0",
-   "last_activity": "2026-12",
+   "last_activity": "2027-01",
    "maturity": "Experimental",
    "download_label": "Website",
    "download_url": "https://getartcraft.com/apps/designcraft",
@@ -1704,7 +1704,7 @@
    "why": "Page layout and print work in a native app.",
    "alternative_to": "Adobe InDesign",
    "note": null,
-   "stars": 5620
+   "stars": 5710
   },
   {
    "name": "Fotema",
@@ -1716,7 +1716,7 @@
    ],
    "interface": "GUI",
    "license": "GPL-3.0-or-later",
-   "last_activity": "2026-11",
+   "last_activity": "2027-01",
    "maturity": "Stable",
    "download_label": "Download",
    "download_url": "https://flathub.org/apps/app.fotema.Fotema",
@@ -1725,7 +1725,7 @@
    "why": "Face recognition and albums without a cloud account.",
    "alternative_to": "Apple Photos and Google Photos",
    "note": null,
-   "stars": 202
+   "stars": 206
   },
   {
    "name": "Graphite",
@@ -1737,7 +1737,7 @@
    ],
    "interface": "GUI",
    "license": "MIT OR Apache-2.0",
-   "last_activity": "2026-12",
+   "last_activity": "2027-01",
    "maturity": "Experimental",
    "download_label": "Website",
    "download_url": "https://editor.graphite.art",
@@ -1746,7 +1746,7 @@
    "why": "Runs in the browser with no install or account.",
    "alternative_to": "Adobe Illustrator and Inkscape",
    "note": "Graphite is a web app in alpha, with its Rust core compiled to WebAssembly.",
-   "stars": 28293
+   "stars": 28523
   },
   {
    "name": "Lap",
@@ -1760,7 +1760,7 @@
    ],
    "interface": "GUI",
    "license": "GPL-3.0-or-later",
-   "last_activity": "2026-12",
+   "last_activity": "2027-01",
    "maturity": "Beta",
    "download_label": "Website",
    "download_url": "https://julyx10.github.io/lap/",
@@ -1769,7 +1769,7 @@
    "why": "No cloud account, on-device photo search.",
    "alternative_to": "Apple Photos and Google Photos",
    "note": "Lap and Fotema keep photo libraries on your own computer; neither syncs to a cloud account.",
-   "stars": 4839
+   "stars": 5019
   },
   {
    "name": "LightCraft",
@@ -1784,7 +1784,7 @@
    ],
    "interface": "GUI",
    "license": "MIT OR Apache-2.0",
-   "last_activity": "2026-12",
+   "last_activity": "2027-01",
    "maturity": "Experimental",
    "download_label": "Website",
    "download_url": "https://getartcraft.com/apps/lightcraft",
@@ -1793,7 +1793,7 @@
    "why": "Non-destructive raw edits with a local photo library.",
    "alternative_to": "Adobe Lightroom",
    "note": null,
-   "stars": 17103
+   "stars": 17551
   },
   {
    "name": "Loupe",
@@ -1828,7 +1828,7 @@
    ],
    "interface": "GUI",
    "license": "MIT",
-   "last_activity": "2026-11",
+   "last_activity": "2026-12",
    "maturity": "Beta",
    "download_label": "Download",
    "download_url": "https://github.com/woelper/oculante/releases",
@@ -1837,7 +1837,7 @@
    "why": "Small, fast viewer with basic editing tools.",
    "alternative_to": "IrfanView and Windows Photo Viewer",
    "note": null,
-   "stars": 1795
+   "stars": 1833
   },
   {
    "name": "OpenPencil",
@@ -1852,7 +1852,7 @@
    ],
    "interface": "GUI",
    "license": "MIT",
-   "last_activity": "2026-11",
+   "last_activity": "2027-01",
    "maturity": "Beta",
    "download_label": "Website",
    "download_url": "https://op.zseven.tech/",
@@ -1861,7 +1861,7 @@
    "why": "Figma-style vector design with code export and a native binary.",
    "alternative_to": "Figma and Pencil",
    "note": "OpenPencil is a 0.8.x AI-first release; its Figma import runs through the CLI and file fidelity is not documented.",
-   "stars": 7672
+   "stars": 8187
   },
   {
    "name": "PaintFE",
@@ -1884,7 +1884,7 @@
    "why": "Portable single executable with no install needed.",
    "alternative_to": "Paint.NET and Adobe Photoshop",
    "note": null,
-   "stars": 431
+   "stars": 435
   },
   {
    "name": "PhotoCraft",
@@ -1899,7 +1899,7 @@
    ],
    "interface": "GUI",
    "license": "MIT OR Apache-2.0",
-   "last_activity": "2026-12",
+   "last_activity": "2027-01",
    "maturity": "Experimental",
    "download_label": "Website",
    "download_url": "https://getartcraft.com/apps/photocraft",
@@ -1909,7 +1909,7 @@
    "alternative_to": "Adobe Photoshop",
    "note": "PhotoCraft, LightCraft, VectorCraft and DesignCraft are ArtCraft alpha releases; DesignCraft is pre-alpha, so expect missing features and rough edges.",
    "highlight": "A native photo editor with layers, masks and real Photoshop PSD files.",
-   "stars": 85218
+   "stars": 87257
   },
   {
    "name": "VectorCraft",
@@ -1924,7 +1924,7 @@
    ],
    "interface": "GUI",
    "license": "MIT OR Apache-2.0",
-   "last_activity": "2026-12",
+   "last_activity": "2027-01",
    "maturity": "Experimental",
    "download_label": "Website",
    "download_url": "https://getartcraft.com/apps/vectorcraft",
@@ -1933,7 +1933,7 @@
    "why": "Native vector drawing that also runs in the browser.",
    "alternative_to": "Adobe Illustrator",
    "note": null,
-   "stars": 12648
+   "stars": 12872
   },
   {
    "name": "DeckCraft",
@@ -1948,7 +1948,7 @@
    ],
    "interface": "GUI",
    "license": "MIT OR Apache-2.0",
-   "last_activity": "2026-12",
+   "last_activity": "2027-01",
    "maturity": "Experimental",
    "download_label": "Website",
    "download_url": "https://getartcraft.com/apps/deckcraft",
@@ -1957,7 +1957,7 @@
    "why": "Builds .pptx decks natively and in the browser.",
    "alternative_to": "Microsoft PowerPoint",
    "note": null,
-   "stars": 5219
+   "stars": 5348
   },
   {
    "name": "Ely Office",
@@ -1971,7 +1971,7 @@
    ],
    "interface": "GUI",
    "license": "MIT",
-   "last_activity": "2026-12",
+   "last_activity": "2027-01",
    "maturity": "Experimental",
    "download_label": "Website",
    "download_url": "https://office.elygpui.com/",
@@ -1980,7 +1980,7 @@
    "why": "Offline; seven apps in one installer.",
    "alternative_to": "Microsoft Office and LibreOffice",
    "note": "Ely Office is early software; check file compatibility before relying on it.",
-   "stars": 2149
+   "stars": 2315
   },
   {
    "name": "GridCraft",
@@ -2004,7 +2004,7 @@
    "why": "Fast native spreadsheets that also run in the browser.",
    "alternative_to": "Microsoft Excel",
    "note": null,
-   "stars": 8277
+   "stars": 8545
   },
   {
    "name": "ibisOffice",
@@ -2019,7 +2019,7 @@
    ],
    "interface": "GUI",
    "license": "AGPL-3.0-only",
-   "last_activity": "2026-11",
+   "last_activity": "2026-12",
    "maturity": "Beta",
    "download_label": "Website",
    "download_url": "https://ibisjp.github.io/ibis-office/",
@@ -2028,7 +2028,7 @@
    "why": "Runs on desktop and in a web browser.",
    "alternative_to": "Microsoft Office and LibreOffice",
    "note": null,
-   "stars": 771
+   "stars": 926
   },
   {
    "name": "Miro",
@@ -2040,7 +2040,7 @@
    ],
    "interface": "GUI",
    "license": "AGPL-3.0-only",
-   "last_activity": "2026-10",
+   "last_activity": "2026-12",
    "maturity": "Beta",
    "download_label": "Download",
    "download_url": "https://github.com/vincent-uden/miro/releases/latest",
@@ -2049,7 +2049,7 @@
    "why": "Tabs, dark mode and keyboard-driven reading.",
    "alternative_to": "Adobe Acrobat Reader",
    "note": "Miro ships only a Windows executable; macOS and Linux users must build from source.",
-   "stars": 569
+   "stars": 574
   },
   {
    "name": "PdfCraft",
@@ -2073,7 +2073,7 @@
    "why": "Read, split, merge and secure PDFs without a browser.",
    "alternative_to": "Adobe Acrobat",
    "note": null,
-   "stars": 24004
+   "stars": 25157
   },
   {
    "name": "Velotype",
@@ -2096,7 +2096,7 @@
    "why": "Native app; exports to HTML and PDF.",
    "alternative_to": "Typora and Microsoft Word",
    "note": null,
-   "stars": 686
+   "stars": 699
   },
   {
    "name": "WordCraft",
@@ -2111,7 +2111,7 @@
    ],
    "interface": "GUI",
    "license": "MIT OR Apache-2.0",
-   "last_activity": "2026-12",
+   "last_activity": "2027-01",
    "maturity": "Experimental",
    "download_label": "Website",
    "download_url": "https://getartcraft.com/apps/wordcraft",
@@ -2120,7 +2120,7 @@
    "why": "Familiar ribbon and .docx files in a native window.",
    "alternative_to": "Microsoft Word",
    "note": "WordCraft, GridCraft, DeckCraft and PdfCraft are ArtCraft alpha releases; check file compatibility before relying on them.",
-   "stars": 19507
+   "stars": 20010
   },
   {
    "name": "Flectar Mail",
@@ -2135,7 +2135,7 @@
    ],
    "interface": "GUI",
    "license": "AGPL-3.0-only",
-   "last_activity": "2026-12",
+   "last_activity": "2027-01",
    "maturity": "Experimental",
    "download_label": "Website",
    "download_url": "https://flectar.com/mail/",
@@ -2144,7 +2144,7 @@
    "why": "Native Rust mail rendering without a browser engine.",
    "alternative_to": "Microsoft Outlook and Apple Mail",
    "note": "Flectar Mail is at its first public preview (tagged beta, 0.1.0-beta.1); the iOS build is unsigned and must be sideloaded.",
-   "stars": 5122
+   "stars": 6210
   },
   {
    "name": "Hylki",
@@ -2156,7 +2156,7 @@
    ],
    "interface": "GUI",
    "license": "AGPL-3.0-or-later",
-   "last_activity": "2026-12",
+   "last_activity": "2027-01",
    "maturity": "Beta",
    "download_label": "Website",
    "download_url": "https://hylki.app/",
@@ -2165,7 +2165,7 @@
    "why": "No telemetry; native GNOME design.",
    "alternative_to": "Microsoft Outlook and Thunderbird",
    "note": null,
-   "stars": 417
+   "stars": 455
   },
   {
    "name": "Meetily",
@@ -2179,7 +2179,7 @@
    ],
    "interface": "GUI",
    "license": "MIT",
-   "last_activity": "2026-11",
+   "last_activity": "2026-12",
    "maturity": "Beta",
    "download_label": "Website",
    "download_url": "https://meetily.ai",
@@ -2188,7 +2188,7 @@
    "why": "Local transcription; no meeting bot joins the call.",
    "alternative_to": "Otter.ai and Fireflies.ai",
    "note": "Meetily ships Windows and macOS installers; Linux uses an install script or a source build. Its releases are marked pre-release.",
-   "stars": 33584
+   "stars": 33907
   },
   {
    "name": "Pebble",
@@ -2202,7 +2202,7 @@
    ],
    "interface": "GUI",
    "license": "AGPL-3.0-only",
-   "last_activity": "2026-11",
+   "last_activity": "2026-12",
    "maturity": "Beta",
    "download_label": "Website",
    "download_url": "https://pebble.byebug.cn/",
@@ -2211,7 +2211,7 @@
    "why": "Local-first mail with a simple interface.",
    "alternative_to": "Microsoft Outlook and Apple Mail",
    "note": null,
-   "stars": 654
+   "stars": 667
   },
   {
    "name": "Penguin Mail",
@@ -2225,7 +2225,7 @@
    ],
    "interface": "GUI",
    "license": "GPL-3.0-or-later",
-   "last_activity": "2026-12",
+   "last_activity": "2027-01",
    "maturity": "Beta",
    "download_label": "Website",
    "download_url": "https://penguin-mail.com/",
@@ -2234,7 +2234,7 @@
    "why": "Mail, calendar and contacts in one local app.",
    "alternative_to": "Microsoft Outlook and Apple Mail",
    "note": null,
-   "stars": 651
+   "stars": 680
   },
   {
    "name": "NoteCraft",
@@ -2247,7 +2247,7 @@
    ],
    "interface": "GUI",
    "license": "MIT OR Apache-2.0",
-   "last_activity": "2026-12",
+   "last_activity": "2027-01",
    "maturity": "Experimental",
    "download_label": "Website",
    "download_url": "https://notecraft.cloud/",
@@ -2256,7 +2256,7 @@
    "why": "Notebooks stored as plain folders and files.",
    "alternative_to": "Microsoft OneNote",
    "note": "NoteCraft stores notebooks as ordinary folders rather than in a cloud notebook.",
-   "stars": 527
+   "stars": 654
   },
   {
    "name": "Quiet",
@@ -2270,7 +2270,7 @@
    ],
    "interface": "GUI",
    "license": "MIT",
-   "last_activity": "2026-12",
+   "last_activity": "2027-01",
    "maturity": "Beta",
    "download_label": "Website",
    "download_url": "https://quiet.md/",
@@ -2279,7 +2279,7 @@
    "why": "Notes are plain files with no account required.",
    "alternative_to": "Notion and Apple Notes",
    "note": "Quiet is beta software changing quickly, and its Linux build is labeled experimental.",
-   "stars": 4357
+   "stars": 5370
   },
   {
    "name": "Readest",
@@ -2304,7 +2304,7 @@
    "why": "EPUB and PDF reading with sync and annotations.",
    "alternative_to": "Amazon Kindle and Apple Books",
    "note": "Readest is a Tauri v2 shell with a TypeScript/Next.js interface; Rust handles native integration. Windows builds need the Edge WebView2 runtime. Its `Cargo.toml` uses the non-SPDX identifier `AGPL-3.0`, and the LICENSE text has no \"or later\" clause, so it is catalogued as AGPL-3.0-only.",
-   "stars": 27508
+   "stars": 28047
   },
   {
    "name": "Rnote",
@@ -2318,7 +2318,7 @@
    ],
    "interface": "GUI",
    "license": "GPL-3.0-or-later",
-   "last_activity": "2026-11",
+   "last_activity": "2026-12",
    "maturity": "Beta",
    "download_label": "Website",
    "download_url": "https://rnote.flxzt.net/",
@@ -2327,7 +2327,7 @@
    "why": "Pressure-sensitive pen input and PDF annotation.",
    "alternative_to": "Microsoft OneNote and GoodNotes",
    "note": null,
-   "stars": 11998
+   "stars": 12053
   },
   {
    "name": "Collie",
@@ -2350,7 +2350,7 @@
    "why": "Minimal, local-only feed reader.",
    "alternative_to": "Feedly",
    "note": null,
-   "stars": 249
+   "stars": 248
   },
   {
    "name": "Donut Browser",
@@ -2364,7 +2364,7 @@
    ],
    "interface": "GUI",
    "license": "AGPL-3.0-only",
-   "last_activity": "2026-12",
+   "last_activity": "2027-01",
    "maturity": "Beta",
    "download_label": "Website",
    "download_url": "https://donutbrowser.com/",
@@ -2373,7 +2373,7 @@
    "why": "Separate profiles for work, shopping and personal accounts.",
    "alternative_to": "Chrome profile managers",
    "note": "Donut Browser is a Chromium-based shell, not an independent browser engine.",
-   "stars": 5050
+   "stars": 5201
   },
   {
    "name": "NewsFlash",
@@ -2417,7 +2417,7 @@
    "why": "Offline-first; no account or cloud needed.",
    "alternative_to": "Feedly and Reeder",
    "note": "Papr's optional AI features require your own API key.",
-   "stars": 619
+   "stars": 624
   },
   {
    "name": "Prism",
@@ -2431,7 +2431,7 @@
    ],
    "interface": "GUI",
    "license": "MIT",
-   "last_activity": "2026-12",
+   "last_activity": "2027-01",
    "maturity": "Stable",
    "download_label": "Website",
    "download_url": "https://prismdl.site/",
@@ -2440,7 +2440,7 @@
    "why": "Parallel downloads with browser extension; no ads.",
    "alternative_to": "Internet Download Manager",
    "note": null,
-   "stars": 5899
+   "stars": 8686
   },
   {
    "name": "Risuko",
@@ -2463,7 +2463,7 @@
    "why": "Handles HTTP, FTP, BitTorrent and magnet links.",
    "alternative_to": "Internet Download Manager and qBittorrent",
    "note": null,
-   "stars": 137
+   "stars": 146
   },
   {
    "name": "SwiftDL",
@@ -2486,7 +2486,7 @@
    "why": "Small installer, parallel downloads, browser extension.",
    "alternative_to": "Internet Download Manager",
    "note": null,
-   "stars": 916
+   "stars": 938
   },
   {
    "name": "WyrmRSS",
@@ -2510,7 +2510,7 @@
    "why": "Self-hosted server plus ready-made desktop app.",
    "alternative_to": "Feedly and Inoreader",
    "note": "WyrmRSS combines a desktop app with an optional self-hosted server, which needs some setup.",
-   "stars": 198
+   "stars": 205
   },
   {
    "name": "Dorion",
@@ -2524,7 +2524,7 @@
    ],
    "interface": "GUI",
    "license": "GPL-3.0-only",
-   "last_activity": "2026-11",
+   "last_activity": "2026-12",
    "maturity": "Stable",
    "download_label": "Download",
    "download_url": "https://github.com/SpikeHD/Dorion/releases/latest",
@@ -2533,7 +2533,7 @@
    "why": "Much smaller footprint than the official Discord app.",
    "alternative_to": "Discord",
    "note": "Dorion is an unofficial client; Discord may treat third-party clients as a terms violation. Its `Cargo.toml` leaves the license field empty even though the LICENSE file is GPLv3.",
-   "stars": 2821
+   "stars": 2840
   },
   {
    "name": "Flying Carpet",
@@ -2557,7 +2557,7 @@
    "why": "Works without internet, accounts or cloud.",
    "alternative_to": "Apple AirDrop",
    "note": null,
-   "stars": 5415
+   "stars": 5432
   },
   {
    "name": "Fractal",
@@ -2601,7 +2601,7 @@
    "why": "Fast native client with modern IRC features.",
    "alternative_to": "Discord",
    "note": "Halloy connects to IRC, a public chat network, not a private messenger.",
-   "stars": 4690
+   "stars": 4719
   },
   {
    "name": "RusTone",
@@ -2624,7 +2624,7 @@
    "why": "Native SIP calling with contacts and presence.",
    "alternative_to": "Skype",
    "note": "RusTone is very new, with a small user base, and needs a SIP phone account.",
-   "stars": 8
+   "stars": 9
   },
   {
    "name": "ZapFast",
@@ -2638,7 +2638,7 @@
    ],
    "interface": "GUI",
    "license": "MIT",
-   "last_activity": "2026-12",
+   "last_activity": "2027-01",
    "maturity": "Beta",
    "download_label": "Download",
    "download_url": "https://zapfast.rocks/download/",
@@ -2647,7 +2647,7 @@
    "why": "Native egui client with no Electron or WebView.",
    "alternative_to": "WhatsApp Desktop",
    "note": "ZapFast is also unofficial: it links as a WhatsApp companion device and may fall outside WhatsApp's terms.",
-   "stars": 6282
+   "stars": 7037
   },
   {
    "name": "Boytacean",
@@ -2662,7 +2662,7 @@
    ],
    "interface": "GUI",
    "license": "Apache-2.0",
-   "last_activity": "2026-11",
+   "last_activity": "2026-12",
    "maturity": "Beta",
    "download_label": "Website",
    "download_url": "https://boytacean.joao.me",
@@ -2671,7 +2671,7 @@
    "why": "Runs in the browser and on the desktop.",
    "alternative_to": "VisualBoyAdvance",
    "note": "Boytacean's author describes it as an educational project.",
-   "stars": 685
+   "stars": 687
   },
   {
    "name": "Dust (DS)",
@@ -2719,7 +2719,7 @@
    "why": "Four-player local and online play, free browser demo.",
    "alternative_to": "Duck Game",
    "note": "Fish Folk: Jumpy's code is open source, but its artwork is non-commercial (CC BY-NC).",
-   "stars": 1898
+   "stars": 1903
   },
   {
    "name": "gopher64",
@@ -2743,7 +2743,7 @@
    "why": "High game compatibility, rollback netplay, Android build.",
    "alternative_to": "Project64",
    "note": null,
-   "stars": 1433
+   "stars": 1454
   },
   {
    "name": "jgenesis",
@@ -2766,7 +2766,7 @@
    "why": "Accurate emulation with a lightweight native interface.",
    "alternative_to": "RetroArch",
    "note": null,
-   "stars": 426
+   "stars": 431
   },
   {
    "name": "OpenFootManager",
@@ -2780,7 +2780,7 @@
    ],
    "interface": "GUI",
    "license": "GPL-3.0-only",
-   "last_activity": "2026-12",
+   "last_activity": "2027-01",
    "maturity": "Beta",
    "download_label": "Website",
    "download_url": "https://openfootmanager.com/",
@@ -2789,7 +2789,7 @@
    "why": "Free and open-source football management sim.",
    "alternative_to": "Football Manager",
    "note": null,
-   "stars": 1223
+   "stars": 1227
   },
   {
    "name": "Plastic",
@@ -2801,7 +2801,7 @@
    ],
    "interface": "GUI",
    "license": "MIT",
-   "last_activity": "2025-11",
+   "last_activity": "2026-12",
    "maturity": "Beta",
    "download_label": "Download",
    "download_url": "https://github.com/Amjad50/plastic/releases",
@@ -2825,7 +2825,7 @@
    ],
    "interface": "GUI",
    "license": "MIT OR Apache-2.0",
-   "last_activity": "2026-12",
+   "last_activity": "2027-01",
    "maturity": "Beta",
    "download_label": "Website",
    "download_url": "https://ruffle.rs/downloads",
@@ -2834,7 +2834,7 @@
    "why": "Runs most Flash content without the dead plugin.",
    "alternative_to": "Adobe Flash Player",
    "note": "Ruffle publishes stable releases (current 0.8.0) as well as nightly builds; the stable line is still pre-1.0.",
-   "stars": 19114
+   "stars": 19307
   },
   {
    "name": "Veloren",
@@ -2878,7 +2878,7 @@
    "why": "GTK4 interface over aircrack-ng style Wi-Fi auditing.",
    "alternative_to": "Aircrack-ng",
    "note": "Airgorah is Linux only, needs root for monitor mode, and is meant for networks you own.",
-   "stars": 7892
+   "stars": 8012
   },
   {
    "name": "EasyTier",
@@ -2902,7 +2902,7 @@
    "why": "Free virtual LAN without a central server.",
    "alternative_to": "Hamachi",
    "note": "EasyTier needs administrator rights to create a virtual network.",
-   "stars": 15745
+   "stars": 16184
   },
   {
    "name": "GP Connect",
@@ -2916,7 +2916,7 @@
    ],
    "interface": "GUI",
    "license": "GPL-3.0-only",
-   "last_activity": "2026-11",
+   "last_activity": "2026-12",
    "maturity": "Stable",
    "download_label": "Download",
    "download_url": "https://github.com/yuezk/GlobalProtect-openconnect/releases",
@@ -2925,7 +2925,7 @@
    "why": "Independent client with SSO and no vendor app.",
    "alternative_to": "Palo Alto GlobalProtect",
    "note": "GP Connect is an unofficial client, not affiliated with Palo Alto Networks. Its `Cargo.toml` uses the non-SPDX identifier `GPL-3.0`, and the LICENSE text has no \"or later\" clause, so it is catalogued as GPL-3.0-only.",
-   "stars": 2390
+   "stars": 2405
   },
   {
    "name": "Mullvad VPN",
@@ -2949,7 +2949,7 @@
    "why": "No email sign-up; open-source client.",
    "alternative_to": "NordVPN",
    "note": "Mullvad VPN is a Rust networking core with an Electron front end.",
-   "stars": 7891
+   "stars": 7995
   },
   {
    "name": "Rowel",
@@ -2973,7 +2973,7 @@
    "why": "Local-first vault with no account or subscription.",
    "alternative_to": "1Password",
    "note": null,
-   "stars": 1101
+   "stars": 1128
   },
   {
    "name": "RustDesk",
@@ -2988,7 +2988,7 @@
    ],
    "interface": "GUI",
    "license": "AGPL-3.0-only",
-   "last_activity": "2026-12",
+   "last_activity": "2027-01",
    "maturity": "Stable",
    "download_label": "Download",
    "download_url": "https://rustdesk.com/download",
@@ -2998,7 +2998,7 @@
    "alternative_to": "TeamViewer",
    "note": "RustDesk uses a Flutter interface over a Rust core.",
    "highlight": "Remote desktop access you can host yourself, with no mandatory account.",
-   "stars": 136437
+   "stars": 139041
   },
   {
    "name": "Sniffnet",
@@ -3012,7 +3012,7 @@
    ],
    "interface": "GUI",
    "license": "MIT OR Apache-2.0",
-   "last_activity": "2026-11",
+   "last_activity": "2026-12",
    "maturity": "Stable",
    "download_label": "Download",
    "download_url": "https://sniffnet.app/download",
@@ -3021,7 +3021,7 @@
    "why": "Clear traffic charts with no account required.",
    "alternative_to": "GlassWire",
    "note": null,
-   "stars": 44060
+   "stars": 44538
   },
   {
    "name": "Anyrun",
@@ -3033,7 +3033,7 @@
    ],
    "interface": "GUI",
    "license": "GPL-3.0-only",
-   "last_activity": "2026-11",
+   "last_activity": "2026-12",
    "maturity": "Beta",
    "download_label": "Download",
    "download_url": "https://github.com/Kirottu/anyrun/releases",
@@ -3042,7 +3042,7 @@
    "why": "Plugin-based launcher with custom themes.",
    "alternative_to": "Windows Start search and Spotlight",
    "note": null,
-   "stars": 1328
+   "stars": 1331
   },
   {
    "name": "COSMIC Desktop",
@@ -3054,7 +3054,7 @@
    ],
    "interface": "GUI",
    "license": "GPL-3.0-only",
-   "last_activity": "2026-12",
+   "last_activity": "2026-11",
    "maturity": "Stable",
    "download_label": "Website",
    "download_url": "https://system76.com/cosmic",
@@ -3063,7 +3063,7 @@
    "why": "Complete Rust desktop with tiling windows and built-in apps.",
    "alternative_to": "Windows desktop and GNOME",
    "note": null,
-   "stars": 7137
+   "stars": 7176
   },
   {
    "name": "Eww",
@@ -3084,7 +3084,7 @@
    "why": "Highly customizable widgets driven by shell scripts.",
    "alternative_to": "Rainmeter and Windows widgets",
    "note": "Eww's latest tagged release is from 2024, though development commits continued into 2026.",
-   "stars": 12800
+   "stars": 12809
   },
   {
    "name": "GlazeWM",
@@ -3105,7 +3105,7 @@
    "why": "i3-style automatic tiling for Windows, configured in YAML.",
    "alternative_to": "FancyZones and Windows Snap",
    "note": "GlazeWM's latest commit is from April 2026 and its latest release is from March 2026. Its `Cargo.toml` uses the non-SPDX identifier `GPL-3`, and the LICENSE text has no \"or later\" clause, so it is catalogued as GPL-3.0-only.",
-   "stars": 13141
+   "stars": 13220
   },
   {
    "name": "Ironbar",
@@ -3126,7 +3126,7 @@
    "why": "Single config file with many built-in modules.",
    "alternative_to": "Windows taskbar and Waybar",
    "note": "Ironbar, Anyrun, Walker, and Niri are Wayland-only; LeftWM is X11-only.",
-   "stars": 1543
+   "stars": 1547
   },
   {
    "name": "Lan Mouse",
@@ -3140,7 +3140,7 @@
    ],
    "interface": "GUI",
    "license": "GPL-3.0-or-later",
-   "last_activity": "2026-10",
+   "last_activity": "2026-12",
    "maturity": "Beta",
    "download_label": "Download",
    "download_url": "https://github.com/feschber/lan-mouse/releases",
@@ -3149,7 +3149,7 @@
    "why": "Software KVM with DTLS encryption and a GTK frontend.",
    "alternative_to": "Synergy",
    "note": "Lan Mouse publishes continuous `main-*` builds; the last tagged stable is v0.11.0 (2026-06-12). It and Oink are both software KVMs: Lan Mouse covers Windows, macOS and Linux with DTLS encryption, while Oink covers Windows and macOS with clipboard and audio sharing.",
-   "stars": 5586
+   "stars": 5635
   },
   {
    "name": "LeftWM",
@@ -3170,7 +3170,7 @@
    "why": "Automatic tiling with themes and multi-monitor support.",
    "alternative_to": "Windows Snap and i3",
    "note": null,
-   "stars": 3055
+   "stars": 3056
   },
   {
    "name": "Niri",
@@ -3182,7 +3182,7 @@
    ],
    "interface": "GUI",
    "license": "GPL-3.0-or-later",
-   "last_activity": "2026-12",
+   "last_activity": "2027-01",
    "maturity": "Beta",
    "download_label": "Website",
    "download_url": "https://niri-wm.github.io/niri/Getting-Started.html",
@@ -3191,7 +3191,7 @@
    "why": "Scrollable columns keep every window visible without overlap.",
    "alternative_to": "Windows Snap layouts and GNOME",
    "note": null,
-   "stars": 29638
+   "stars": 29921
   },
   {
    "name": "OpenLogi",
@@ -3205,7 +3205,7 @@
    ],
    "interface": "GUI",
    "license": "MIT OR Apache-2.0",
-   "last_activity": "2026-12",
+   "last_activity": "2027-01",
    "maturity": "Beta",
    "download_label": "Download",
    "download_url": "https://github.com/AprilNEA/OpenLogi/releases",
@@ -3214,7 +3214,7 @@
    "why": "Native alternative to Logitech's account-based Options+ app.",
    "alternative_to": "Logitech Options+",
    "note": "OpenLogi is pre-1.0; its README warns that features and configuration may still change.",
-   "stars": 27269
+   "stars": 28234
   },
   {
    "name": "Paneru",
@@ -3226,7 +3226,7 @@
    ],
    "interface": "GUI",
    "license": "MIT",
-   "last_activity": "2026-11",
+   "last_activity": "2026-12",
    "maturity": "Beta",
    "download_label": "Website",
    "download_url": "https://github.com/karinushka/paneru",
@@ -3235,7 +3235,7 @@
    "why": "Keyboard-driven tiling for macOS with multiple layouts.",
    "alternative_to": "Rectangle and Windows Snap",
    "note": "Paneru requires accessibility permissions; install it with cargo, Homebrew or Nix; there is no app bundle.",
-   "stars": 2559
+   "stars": 2573
   },
   {
    "name": "Seelen UI",
@@ -3256,7 +3256,7 @@
    "why": "Full shell replacement with themes, widgets and 70+ languages.",
    "alternative_to": "StartAllBack and Windows shell",
    "note": "Seelen UI is Windows 10/11 only and replaces Explorer's shell components.",
-   "stars": 19045
+   "stars": 19415
   },
   {
    "name": "Walker",
@@ -3277,7 +3277,7 @@
    "why": "Themeable launcher with many built-in providers.",
    "alternative_to": "Spotlight and Windows Start search",
    "note": null,
-   "stars": 3123
+   "stars": 3129
   },
   {
    "name": "EcoPaste",
@@ -3290,7 +3290,7 @@
    ],
    "interface": "GUI",
    "license": "Apache-2.0",
-   "last_activity": "2026-08",
+   "last_activity": "2027-01",
    "maturity": "Stable",
    "download_label": "Download",
    "download_url": "https://github.com/EcoPasteHub/EcoPaste/releases/latest",
@@ -3299,7 +3299,7 @@
    "why": "Fast, searchable clipboard history with favorites.",
    "alternative_to": "Windows Clipboard History and Maccy",
    "note": "EcoPaste has no Linux build; it targets Windows and macOS only.",
-   "stars": 7749
+   "stars": 7853
   },
   {
    "name": "Espanso",
@@ -3313,7 +3313,7 @@
    ],
    "interface": "Both",
    "license": "GPL-3.0-only",
-   "last_activity": "2026-11",
+   "last_activity": "2026-12",
    "maturity": "Stable",
    "download_label": "Download",
    "download_url": "https://espanso.org/install/",
@@ -3322,7 +3322,7 @@
    "why": "Local-only snippets with no account or cloud.",
    "alternative_to": "TextExpander and AutoHotkey text shortcuts",
    "note": null,
-   "stars": 14980
+   "stars": 15056
   },
   {
    "name": "Eyedropper",
@@ -3334,7 +3334,7 @@
    ],
    "interface": "GUI",
    "license": "GPL-3.0-only",
-   "last_activity": "2026-11",
+   "last_activity": "2026-12",
    "maturity": "Stable",
    "download_label": "Download",
    "download_url": "https://apps.gnome.org/Eyedropper/",
@@ -3355,7 +3355,7 @@
    ],
    "interface": "GUI",
    "license": "GPL-3.0-or-later",
-   "last_activity": "2026-11",
+   "last_activity": "2026-12",
    "maturity": "Experimental",
    "download_label": "Download",
    "download_url": "https://apps.gnome.org/Obfuscate/",
@@ -3377,7 +3377,7 @@
    ],
    "interface": "GUI",
    "license": "GPL-3.0-only",
-   "last_activity": "2026-11",
+   "last_activity": "2026-12",
    "maturity": "Experimental",
    "download_label": "Download",
    "download_url": "https://github.com/oinkvm/oink/releases/latest",
@@ -3386,7 +3386,7 @@
    "why": "Shares keyboard, clipboard and audio between machines.",
    "alternative_to": "Synergy and Universal Control",
    "note": "Oink supports Windows and macOS only, and Windows 10 needs the WebView2 runtime. Oink and Lan Mouse are both software KVMs: Oink shares a clipboard and audio across Windows and macOS, while Lan Mouse covers Windows, macOS and Linux with DTLS encryption.",
-   "stars": 4619
+   "stars": 5050
   },
   {
    "name": "Overskride",
@@ -3407,7 +3407,7 @@
    "why": "Desktop-agnostic Bluetooth manager with file transfer.",
    "alternative_to": "Windows Bluetooth settings",
    "note": null,
-   "stars": 921
+   "stars": 923
   },
   {
    "name": "Popsicle",
@@ -3419,7 +3419,7 @@
    ],
    "interface": "GUI",
    "license": "MIT",
-   "last_activity": "2026-11",
+   "last_activity": "2026-12",
    "maturity": "Stable",
    "download_label": "Website",
    "download_url": "https://github.com/pop-os/popsicle",
@@ -3428,7 +3428,7 @@
    "why": "Straightforward USB flashing from the Pop!_OS team.",
    "alternative_to": "Rufus and balenaEtcher",
    "note": "Popsicle's release tags carry no binaries; install it from your distribution or the repository.",
-   "stars": 874
+   "stars": 875
   },
   {
    "name": "Satty",
@@ -3449,7 +3449,7 @@
    "why": "Fast keyboard workflow with blur and crop.",
    "alternative_to": "Snip & Sketch and Flameshot",
    "note": "Satty is usually launched from a screenshot keyboard shortcut.",
-   "stars": 2564
+   "stars": 2588
   },
   {
    "name": "Switcheroo",
@@ -3461,7 +3461,7 @@
    ],
    "interface": "GUI",
    "license": "GPL-3.0-only",
-   "last_activity": "2026-11",
+   "last_activity": "2026-09",
    "maturity": "Stable",
    "download_label": "Download",
    "download_url": "https://apps.gnome.org/Converter/",
@@ -3470,7 +3470,7 @@
    "why": "Batch conversion, resizing and metadata removal.",
    "alternative_to": "Format Factory and Preview export",
    "note": null,
-   "stars": 89
+   "stars": 90
   },
   {
    "name": "RapidRAW",
@@ -3494,7 +3494,7 @@
    "why": "Non-destructive RAW editing with a built-in photo library.",
    "alternative_to": "Adobe Lightroom",
    "note": "RapidRAW is a Tauri app (Rust plus TypeScript). The mobile version is for Android.",
-   "stars": 11584
+   "stars": 11836
   },
   {
    "name": "rusty-teams",
@@ -3508,7 +3508,7 @@
    ],
    "interface": "GUI",
    "license": "MIT",
-   "last_activity": "2026-12",
+   "last_activity": "2027-01",
    "maturity": "Beta",
    "download_label": "Website",
    "download_url": "https://rusty-teams.app/",
@@ -3517,7 +3517,7 @@
    "why": "Native app; no app registration needed for work accounts.",
    "alternative_to": "Microsoft Teams",
    "note": "Unofficial client that uses the same web APIs as Teams, which can change. Linux needs Wayland and a browser installed; calls and meetings are unstable; macOS is Apple Silicon only and not notarized, so macOS asks you to allow the first launch.",
-   "stars": 3452
+   "stars": 4213
   },
   {
    "name": "Serein",
@@ -3531,7 +3531,7 @@
    ],
    "interface": "GUI",
    "license": "MIT OR Apache-2.0",
-   "last_activity": "2026-12",
+   "last_activity": "2027-01",
    "maturity": "Experimental",
    "download_label": "Download",
    "download_url": "https://github.com/ViceVerse-cz/Serein/releases",
@@ -3540,7 +3540,7 @@
    "why": "Native app instead of Electron, with published benchmarks.",
    "alternative_to": "Discord",
    "note": "Unofficial Discord client with nightly builds only. Its README warns that using it may break Discord's rules and risk account termination. Linux screen sharing is unverified, and live Discord and audio testing is incomplete.",
-   "stars": 2460
+   "stars": 2554
   },
   {
    "name": "LastWave Desktop",
@@ -3554,7 +3554,7 @@
    ],
    "interface": "GUI",
    "license": "GPL-3.0-only",
-   "last_activity": "2026-12",
+   "last_activity": "2027-01",
    "maturity": "Stable",
    "download_label": "Website",
    "download_url": "https://lastwave.clashprojects.in/",
@@ -3563,7 +3563,7 @@
    "why": "Synced lyrics and community plugins in a desktop music app.",
    "alternative_to": "YouTube Music",
    "note": "Unofficial client, not affiliated with YouTube. Signing in to YouTube Music enables library sync. Tauri app (Rust plus Svelte).",
-   "stars": 3718
+   "stars": 5043
   },
   {
    "name": "limusic",
@@ -3586,7 +3586,7 @@
    "why": "No ads in the audio and no bundled web browser.",
    "alternative_to": "YouTube Music",
    "note": "Unofficial client. The macOS build is for Apple Silicon only; Intel Macs must build it from source. A native v2 line is still in alpha.",
-   "stars": 2546
+   "stars": 2714
   },
   {
    "name": "Warp",
@@ -3609,7 +3609,7 @@
    "why": "Built-in AI coding agent, or bring your own.",
    "alternative_to": "Terminal on macOS and Windows Terminal",
    "note": "Warp is built around AI features. The UI framework crates are MIT-licensed (LICENSE-MIT); the rest is AGPL-3.0. The latest tagged stable release is from June 2026.",
-   "stars": 66366
+   "stars": 66481
   },
   {
    "name": "Neovide",
@@ -3632,7 +3632,7 @@
    "why": "Neovim in its own window with graphical improvements.",
    "alternative_to": "Neovim in a terminal and VS Code",
    "note": "Neovide needs Neovim 0.12 or newer installed separately.",
-   "stars": 15357
+   "stars": 15388
   },
   {
    "name": "Monolith",
@@ -3646,7 +3646,7 @@
    ],
    "interface": "Both",
    "license": "0BSD",
-   "last_activity": "2026-12",
+   "last_activity": "2027-01",
    "maturity": "Stable",
    "download_label": "Download",
    "download_url": "https://github.com/Y2Z/monolith/releases",
@@ -3655,7 +3655,7 @@
    "why": "One file per page, with images and styles embedded.",
    "alternative_to": "SingleFile and the browser Save As feature",
    "note": "Monolith is mainly a command-line tool; the releases also include a desktop app.",
-   "stars": 15679
+   "stars": 15723
   },
   {
    "name": "rqbit",
@@ -3678,7 +3678,7 @@
    "why": "Web page and desktop app on top of one downloader.",
    "alternative_to": "qBittorrent and Transmission",
    "note": "The desktop app is a thin wrapper around the web page interface (Tauri).",
-   "stars": 2080
+   "stars": 2143
   },
   {
    "name": "spotify-player",
@@ -3692,7 +3692,7 @@
    ],
    "interface": "Terminal",
    "license": "MIT",
-   "last_activity": "2026-11",
+   "last_activity": "2026-12",
    "maturity": "Beta",
    "download_label": "Download",
    "download_url": "https://github.com/aome510/spotify-player/releases",
@@ -3701,7 +3701,7 @@
    "why": "Streams Spotify directly from the terminal.",
    "alternative_to": "Spotify",
    "note": "Unofficial client built on librespot; runs in a terminal window and needs a Spotify Premium account.",
-   "stars": 7356
+   "stars": 7387
   }
  ],
  "meta": {
